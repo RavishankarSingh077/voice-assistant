@@ -1,0 +1,173 @@
+/* Voice Assistant Styles */
+
+#voice-assistant-container {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+/* Pulse animation for listening indicator */
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.6;
+        transform: scale(1.1);
+    }
+}
+
+/* Listening dot animation */
+#voice-listening-dot {
+    box-shadow: 0 0 8px rgba(40, 167, 69, 0.8);
+}
+
+@keyframes pulse-dot {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+        box-shadow: 0 0 8px rgba(40, 167, 69, 0.8);
+    }
+    50% {
+        opacity: 0.7;
+        transform: scale(1.3);
+        box-shadow: 0 0 12px rgba(40, 167, 69, 1);
+    }
+}
+
+#voice-listening-dot {
+    animation: pulse-dot 1.5s infinite;
+}
+
+/* Toggle button hover effect */
+#voice-toggle-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.5);
+}
+
+/* Input focus effect */
+#voice-input:focus {
+    border-color: #667eea !important;
+}
+
+/* Button hover effects */
+#voice-mic-btn:hover {
+    background: #c82333 !important;
+}
+
+#voice-send-btn:hover {
+    background: #5568d3 !important;
+}
+
+/* Scrollbar styling */
+#voice-messages::-webkit-scrollbar {
+    width: 6px;
+}
+
+#voice-messages::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+#voice-messages::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
+
+#voice-messages::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* Message animations */
+.voice-message {
+    animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeOut {
+    from {
+        opacity: 1;
+    }
+    to {
+        opacity: 0;
+    }
+}
+
+/* Feedback buttons styling */
+.feedback-buttons {
+    margin-top: 8px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.feedback-btn {
+    background: #e9ecef !important;
+    border: 2px solid #dee2e6 !important;
+    padding: 6px 12px !important;
+    border-radius: 6px !important;
+    cursor: pointer !important;
+    font-size: 18px !important;
+    transition: all 0.2s ease !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-width: 40px !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important;
+}
+
+.feedback-btn:hover:not(:disabled) {
+    transform: scale(1.1) !important;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15) !important;
+}
+
+.feedback-btn-up:hover:not(:disabled) {
+    background: #d4edda !important;
+    border-color: #28a745 !important;
+}
+
+.feedback-btn-down:hover:not(:disabled) {
+    background: #f8d7da !important;
+    border-color: #dc3545 !important;
+}
+
+.feedback-btn:active:not(:disabled) {
+    transform: scale(0.95) !important;
+}
+
+.feedback-btn:disabled {
+    cursor: not-allowed !important;
+    opacity: 0.6 !important;
+}
+
+.feedback-btn.selected {
+    color: white !important;
+}
+
+.feedback-btn-up.selected {
+    background: #28a745 !important;
+    border-color: #28a745 !important;
+}
+
+.feedback-btn-down.selected {
+    background: #dc3545 !important;
+    border-color: #dc3545 !important;
+}
+
+.feedback-confirmation {
+    margin-left: 8px;
+    color: #28a745;
+    font-size: 12px;
+    font-weight: 500;
+    animation: fadeIn 0.3s ease;
+}
+

@@ -1,0 +1,2222 @@
+ERROR - 2025-12-09 04:02:58 --> ============================================
+ERROR - 2025-12-09 04:02:58 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:02:58 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => hi
+)
+
+ERROR - 2025-12-09 04:02:58 --> Request method: POST
+ERROR - 2025-12-09 04:02:58 --> ============================================
+ERROR - 2025-12-09 04:02:59 --> mysqli_sql_exception: Unknown column 'c.name' in 'field list' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT c.name, ...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT c.name, ...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT c.name, ...')
+#3 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(256): CodeIgniter\Database\BaseConnection->query('SELECT c.name, ...')
+#4 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(75): CometAgent->execute_sql('SELECT c.name, ...')
+#5 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(343): CometAgent->process_message('hi')
+#6 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-09 04:03:08 --> ============================================
+ERROR - 2025-12-09 04:03:08 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:03:08 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => hello
+)
+
+ERROR - 2025-12-09 04:03:08 --> Request method: POST
+ERROR - 2025-12-09 04:03:08 --> ============================================
+ERROR - 2025-12-09 04:03:09 --> mysqli_sql_exception: Unknown column 'r.name' in 'field list' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT r.name, ...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT r.name, ...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT r.name, ...')
+#3 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(256): CodeIgniter\Database\BaseConnection->query('SELECT r.name, ...')
+#4 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(75): CometAgent->execute_sql('SELECT r.name, ...')
+#5 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(343): CometAgent->process_message('hello')
+#6 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-09 04:03:27 --> ============================================
+ERROR - 2025-12-09 04:03:27 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:03:27 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => What is the price of the Zalonspa Website project?
+)
+
+ERROR - 2025-12-09 04:03:27 --> Request method: POST
+ERROR - 2025-12-09 04:03:27 --> ============================================
+ERROR - 2025-12-09 04:03:41 --> ============================================
+ERROR - 2025-12-09 04:03:41 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:03:41 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => how much invoiced for client easy padhai
+)
+
+ERROR - 2025-12-09 04:03:41 --> Request method: POST
+ERROR - 2025-12-09 04:03:41 --> ============================================
+ERROR - 2025-12-09 04:03:41 --> mysqli_sql_exception: Unknown column 'i.amount' in 'field list' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT COALESCE...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COALESCE...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COALESCE...')
+#3 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(256): CodeIgniter\Database\BaseConnection->query('SELECT COALESCE...')
+#4 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(124): CometAgent->execute_sql('SELECT COALESCE...')
+#5 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(43): CometAgent->semantic_router('how much invoic...')
+#6 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(343): CometAgent->process_message('how much invoic...')
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#9 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+ERROR - 2025-12-09 04:03:42 --> mysqli_sql_exception: Unknown column 'amount' in 'field list' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT SUM(amou...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(amou...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(amou...')
+#3 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(256): CodeIgniter\Database\BaseConnection->query('SELECT SUM(amou...')
+#4 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(75): CometAgent->execute_sql('SELECT SUM(amou...')
+#5 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(343): CometAgent->process_message('how much invoic...')
+#6 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-09 04:04:00 --> ============================================
+ERROR - 2025-12-09 04:04:00 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:04:00 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => How many project we have for Easy Padhai
+)
+
+ERROR - 2025-12-09 04:04:00 --> Request method: POST
+ERROR - 2025-12-09 04:04:00 --> ============================================
+ERROR - 2025-12-09 04:04:36 --> ============================================
+ERROR - 2025-12-09 04:04:36 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:04:36 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => How many project we have for "Easy Padhai"?
+)
+
+ERROR - 2025-12-09 04:04:36 --> Request method: POST
+ERROR - 2025-12-09 04:04:36 --> ============================================
+ERROR - 2025-12-09 04:04:57 --> ============================================
+ERROR - 2025-12-09 04:04:57 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:04:57 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => hi
+)
+
+ERROR - 2025-12-09 04:04:57 --> Request method: POST
+ERROR - 2025-12-09 04:04:57 --> ============================================
+ERROR - 2025-12-09 04:04:58 --> mysqli_sql_exception: Unknown column 'c.name' in 'field list' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT c.name, ...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT c.name, ...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT c.name, ...')
+#3 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(256): CodeIgniter\Database\BaseConnection->query('SELECT c.name, ...')
+#4 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(75): CometAgent->execute_sql('SELECT c.name, ...')
+#5 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(343): CometAgent->process_message('hi')
+#6 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-09 04:05:02 --> ============================================
+ERROR - 2025-12-09 04:05:02 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:05:02 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => hello
+)
+
+ERROR - 2025-12-09 04:05:02 --> Request method: POST
+ERROR - 2025-12-09 04:05:02 --> ============================================
+ERROR - 2025-12-09 04:05:04 --> mysqli_sql_exception: Unknown column 'r.name' in 'field list' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT r.name A...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT r.name A...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT r.name A...')
+#3 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(256): CodeIgniter\Database\BaseConnection->query('SELECT r.name A...')
+#4 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(75): CometAgent->execute_sql('SELECT r.name A...')
+#5 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(343): CometAgent->process_message('hello')
+#6 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-09 04:05:14 --> ============================================
+ERROR - 2025-12-09 04:05:14 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:05:14 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => how can you help me
+)
+
+ERROR - 2025-12-09 04:05:14 --> Request method: POST
+ERROR - 2025-12-09 04:05:14 --> ============================================
+ERROR - 2025-12-09 04:05:15 --> mysqli_sql_exception: Unknown column 'r.name' in 'field list' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT r.name A...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT r.name A...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT r.name A...')
+#3 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(256): CodeIgniter\Database\BaseConnection->query('SELECT r.name A...')
+#4 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(75): CometAgent->execute_sql('SELECT r.name A...')
+#5 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(343): CometAgent->process_message('how can you hel...')
+#6 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-09 04:05:36 --> ============================================
+ERROR - 2025-12-09 04:05:36 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:05:36 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => What is the price of the Zalonspa Website project?
+)
+
+ERROR - 2025-12-09 04:05:36 --> Request method: POST
+ERROR - 2025-12-09 04:05:36 --> ============================================
+ERROR - 2025-12-09 04:06:00 --> ============================================
+ERROR - 2025-12-09 04:06:00 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:06:00 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => What is the price of FASC AI Website project?
+)
+
+ERROR - 2025-12-09 04:06:00 --> Request method: POST
+ERROR - 2025-12-09 04:06:00 --> ============================================
+ERROR - 2025-12-09 04:06:19 --> ============================================
+ERROR - 2025-12-09 04:06:19 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:06:19 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => highest price project
+)
+
+ERROR - 2025-12-09 04:06:19 --> Request method: POST
+ERROR - 2025-12-09 04:06:19 --> ============================================
+ERROR - 2025-12-09 04:06:51 --> ============================================
+ERROR - 2025-12-09 04:06:51 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:06:51 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => What is the price of the Zalonspa Website project?
+)
+
+ERROR - 2025-12-09 04:06:51 --> Request method: POST
+ERROR - 2025-12-09 04:06:51 --> ============================================
+ERROR - 2025-12-09 04:07:05 --> ============================================
+ERROR - 2025-12-09 04:07:05 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:07:05 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => how much invoiced for client easy padhai
+)
+
+ERROR - 2025-12-09 04:07:05 --> Request method: POST
+ERROR - 2025-12-09 04:07:05 --> ============================================
+ERROR - 2025-12-09 04:07:05 --> mysqli_sql_exception: Unknown column 'i.amount' in 'field list' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT COALESCE...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COALESCE...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COALESCE...')
+#3 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(256): CodeIgniter\Database\BaseConnection->query('SELECT COALESCE...')
+#4 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(124): CometAgent->execute_sql('SELECT COALESCE...')
+#5 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(43): CometAgent->semantic_router('how much invoic...')
+#6 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(343): CometAgent->process_message('how much invoic...')
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#9 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+ERROR - 2025-12-09 04:07:06 --> mysqli_sql_exception: Unknown column 'amount' in 'field list' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT SUM(amou...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(amou...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(amou...')
+#3 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(256): CodeIgniter\Database\BaseConnection->query('SELECT SUM(amou...')
+#4 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(75): CometAgent->execute_sql('SELECT SUM(amou...')
+#5 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(343): CometAgent->process_message('how much invoic...')
+#6 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-09 04:07:18 --> ============================================
+ERROR - 2025-12-09 04:07:18 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:07:18 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => How many projects status hold
+)
+
+ERROR - 2025-12-09 04:07:18 --> Request method: POST
+ERROR - 2025-12-09 04:07:18 --> ============================================
+ERROR - 2025-12-09 04:22:51 --> ============================================
+ERROR - 2025-12-09 04:22:51 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:22:51 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => hi
+)
+
+ERROR - 2025-12-09 04:22:51 --> Request method: POST
+ERROR - 2025-12-09 04:22:51 --> ============================================
+ERROR - 2025-12-09 04:23:03 --> ============================================
+ERROR - 2025-12-09 04:23:03 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:23:03 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => hello
+)
+
+ERROR - 2025-12-09 04:23:03 --> Request method: POST
+ERROR - 2025-12-09 04:23:03 --> ============================================
+ERROR - 2025-12-09 04:23:06 --> mysqli_sql_exception: Unknown column 'c.client_id' in 'on clause' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT r.title,...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT r.title,...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT r.title,...')
+#3 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(256): CodeIgniter\Database\BaseConnection->query('SELECT r.title,...')
+#4 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(75): CometAgent->execute_sql('SELECT r.title,...')
+#5 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(343): CometAgent->process_message('hello')
+#6 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-09 04:23:19 --> ============================================
+ERROR - 2025-12-09 04:23:19 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:23:19 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => What is the price of the Zalonspa Website project?
+)
+
+ERROR - 2025-12-09 04:23:19 --> Request method: POST
+ERROR - 2025-12-09 04:23:19 --> ============================================
+ERROR - 2025-12-09 04:23:34 --> ============================================
+ERROR - 2025-12-09 04:23:34 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:23:34 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => how much invoiced for client easy padhai
+)
+
+ERROR - 2025-12-09 04:23:34 --> Request method: POST
+ERROR - 2025-12-09 04:23:34 --> ============================================
+ERROR - 2025-12-09 04:23:49 --> ============================================
+ERROR - 2025-12-09 04:23:49 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:23:49 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => How many projects status "hold"?
+)
+
+ERROR - 2025-12-09 04:23:49 --> Request method: POST
+ERROR - 2025-12-09 04:23:49 --> ============================================
+ERROR - 2025-12-09 04:24:55 --> ============================================
+ERROR - 2025-12-09 04:24:55 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:24:55 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => How many projects are currently open?
+)
+
+ERROR - 2025-12-09 04:24:55 --> Request method: POST
+ERROR - 2025-12-09 04:24:55 --> ============================================
+ERROR - 2025-12-09 04:25:34 --> ============================================
+ERROR - 2025-12-09 04:25:34 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:25:34 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => What is the sum of all invoice amounts this year?
+)
+
+ERROR - 2025-12-09 04:25:34 --> Request method: POST
+ERROR - 2025-12-09 04:25:34 --> ============================================
+ERROR - 2025-12-09 04:26:58 --> ============================================
+ERROR - 2025-12-09 04:26:58 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:26:58 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => how much invoiced for client easy padhai
+)
+
+ERROR - 2025-12-09 04:26:58 --> Request method: POST
+ERROR - 2025-12-09 04:26:58 --> ============================================
+ERROR - 2025-12-09 04:27:12 --> ============================================
+ERROR - 2025-12-09 04:27:12 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:27:12 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => how many projects for Easy Padhai
+)
+
+ERROR - 2025-12-09 04:27:12 --> Request method: POST
+ERROR - 2025-12-09 04:27:12 --> ============================================
+ERROR - 2025-12-09 04:27:27 --> ============================================
+ERROR - 2025-12-09 04:27:27 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:27:27 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => total of all invoices this month
+)
+
+ERROR - 2025-12-09 04:27:27 --> Request method: POST
+ERROR - 2025-12-09 04:27:27 --> ============================================
+ERROR - 2025-12-09 04:27:48 --> ============================================
+ERROR - 2025-12-09 04:27:48 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:27:48 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => hello
+)
+
+ERROR - 2025-12-09 04:27:48 --> Request method: POST
+ERROR - 2025-12-09 04:27:48 --> ============================================
+ERROR - 2025-12-09 04:27:58 --> ============================================
+ERROR - 2025-12-09 04:27:58 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:27:58 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => how can you help me
+)
+
+ERROR - 2025-12-09 04:27:58 --> Request method: POST
+ERROR - 2025-12-09 04:27:58 --> ============================================
+ERROR - 2025-12-09 04:27:59 --> mysqli_sql_exception: Unknown column 'c.client_id' in 'on clause' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT r.title,...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT r.title,...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT r.title,...')
+#3 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(256): CodeIgniter\Database\BaseConnection->query('SELECT r.title,...')
+#4 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(75): CometAgent->execute_sql('SELECT r.title,...')
+#5 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(343): CometAgent->process_message('how can you hel...')
+#6 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-09 04:28:15 --> ============================================
+ERROR - 2025-12-09 04:28:15 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 04:28:15 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => What is the price of FASC AI Website project
+)
+
+ERROR - 2025-12-09 04:28:15 --> Request method: POST
+ERROR - 2025-12-09 04:28:15 --> ============================================
+ERROR - 2025-12-09 05:43:25 --> ============================================
+ERROR - 2025-12-09 05:43:25 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 05:43:25 --> POST data: Array
+(
+    [fasc_csrf_token] => c704833100b6836b7c85fc4d89dcedb8
+    [message] => how many projects status hold?
+)
+
+ERROR - 2025-12-09 05:43:25 --> Request method: POST
+ERROR - 2025-12-09 05:43:25 --> ============================================
+ERROR - 2025-12-09 05:51:48 --> ============================================
+ERROR - 2025-12-09 05:51:48 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 05:51:48 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => projects on hold
+)
+
+ERROR - 2025-12-09 05:51:48 --> Request method: POST
+ERROR - 2025-12-09 05:51:48 --> ============================================
+ERROR - 2025-12-09 05:51:53 --> ============================================
+ERROR - 2025-12-09 05:51:53 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 05:51:53 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => how many project status hold
+)
+
+ERROR - 2025-12-09 05:51:53 --> Request method: POST
+ERROR - 2025-12-09 05:51:53 --> ============================================
+ERROR - 2025-12-09 05:54:15 --> ============================================
+ERROR - 2025-12-09 05:54:15 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 05:54:15 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => projects do we have status hold
+)
+
+ERROR - 2025-12-09 05:54:15 --> Request method: POST
+ERROR - 2025-12-09 05:54:15 --> ============================================
+ERROR - 2025-12-09 05:54:29 --> ============================================
+ERROR - 2025-12-09 05:54:29 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 05:54:29 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => How many projects do we have status hold?
+)
+
+ERROR - 2025-12-09 05:54:29 --> Request method: POST
+ERROR - 2025-12-09 05:54:29 --> ============================================
+ERROR - 2025-12-09 05:54:54 --> ============================================
+ERROR - 2025-12-09 05:54:54 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 05:54:54 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => how many projects do we have status hold
+)
+
+ERROR - 2025-12-09 05:54:54 --> Request method: POST
+ERROR - 2025-12-09 05:54:54 --> ============================================
+ERROR - 2025-12-09 05:57:47 --> ============================================
+ERROR - 2025-12-09 05:57:47 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 05:57:47 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => projects do we have status open
+)
+
+ERROR - 2025-12-09 05:57:47 --> Request method: POST
+ERROR - 2025-12-09 05:57:47 --> ============================================
+ERROR - 2025-12-09 06:01:47 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'fasccr1' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'fasccr1', 3306, '', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\crm\app\Models\Crud_model.php(28): CodeIgniter\Database\BaseConnection->query('SET sql_mode = ...')
+#4 C:\xampp\htdocs\crm\app\Models\Settings_model.php(11): App\Models\Crud_model->__construct('settings')
+#5 C:\xampp\htdocs\crm\system\Config\Factories.php(236): App\Models\Settings_model->__construct(NULL)
+#6 C:\xampp\htdocs\crm\system\Config\Factories.php(170): CodeIgniter\Config\Factories::createInstance('models', 'App\\Models\\Sett...', Array)
+#7 C:\xampp\htdocs\crm\system\Common.php(804): CodeIgniter\Config\Factories::__callStatic('models', Array)
+#8 C:\xampp\htdocs\crm\app\Controllers\App_Controller.php(101): model('App\\Models\\Sett...')
+#9 C:\xampp\htdocs\crm\app\Controllers\Security_Controller.php(21): App\Controllers\App_Controller->__construct()
+#10 C:\xampp\htdocs\crm\app\Controllers\Messages.php(8): App\Controllers\Security_Controller->__construct()
+#11 C:\xampp\htdocs\crm\system\CodeIgniter.php(903): App\Controllers\Messages->__construct()
+#12 C:\xampp\htdocs\crm\system\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+#13 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#14 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#15 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#16 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#17 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'fasccr1' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\crm\app\Models\Crud_model.php(28): CodeIgniter\Database\BaseConnection->query('SET sql_mode = ...')
+#3 C:\xampp\htdocs\crm\app\Models\Settings_model.php(11): App\Models\Crud_model->__construct('settings')
+#4 C:\xampp\htdocs\crm\system\Config\Factories.php(236): App\Models\Settings_model->__construct(NULL)
+#5 C:\xampp\htdocs\crm\system\Config\Factories.php(170): CodeIgniter\Config\Factories::createInstance('models', 'App\\Models\\Sett...', Array)
+#6 C:\xampp\htdocs\crm\system\Common.php(804): CodeIgniter\Config\Factories::__callStatic('models', Array)
+#7 C:\xampp\htdocs\crm\app\Controllers\App_Controller.php(101): model('App\\Models\\Sett...')
+#8 C:\xampp\htdocs\crm\app\Controllers\Security_Controller.php(21): App\Controllers\App_Controller->__construct()
+#9 C:\xampp\htdocs\crm\app\Controllers\Messages.php(8): App\Controllers\Security_Controller->__construct()
+#10 C:\xampp\htdocs\crm\system\CodeIgniter.php(903): App\Controllers\Messages->__construct()
+#11 C:\xampp\htdocs\crm\system\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+#12 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#14 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#15 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#16 {main}
+CRITICAL - 2025-12-09 06:01:47 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'fasccr1'
+[Method: POST, Route: messages/count_notifications]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Models\Crud_model.php(28): CodeIgniter\Database\BaseConnection->query('SET sql_mode = \'\'')
+ 3 APPPATH\Models\Settings_model.php(11): App\Models\Crud_model->__construct('settings')
+ 4 SYSTEMPATH\Config\Factories.php(236): App\Models\Settings_model->__construct(null)
+ 5 SYSTEMPATH\Config\Factories.php(170): CodeIgniter\Config\Factories::createInstance('models', 'App\\Models\\Settings_model', [...])
+ 6 SYSTEMPATH\Common.php(804): CodeIgniter\Config\Factories::__callStatic('models', [...])
+ 7 APPPATH\Controllers\App_Controller.php(101): model('App\\Models\\Settings_model')
+ 8 APPPATH\Controllers\Security_Controller.php(21): App\Controllers\App_Controller->__construct()
+ 9 APPPATH\Controllers\Messages.php(8): App\Controllers\Security_Controller->__construct()
+10 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Messages->__construct()
+11 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-12-09 06:01:48 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'fasccr1' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'fasccr1', 3306, '', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\crm\app\Models\Crud_model.php(28): CodeIgniter\Database\BaseConnection->query('SET sql_mode = ...')
+#4 C:\xampp\htdocs\crm\app\Models\Settings_model.php(11): App\Models\Crud_model->__construct('settings')
+#5 C:\xampp\htdocs\crm\system\Config\Factories.php(236): App\Models\Settings_model->__construct(NULL)
+#6 C:\xampp\htdocs\crm\system\Config\Factories.php(170): CodeIgniter\Config\Factories::createInstance('models', 'App\\Models\\Sett...', Array)
+#7 C:\xampp\htdocs\crm\system\Common.php(804): CodeIgniter\Config\Factories::__callStatic('models', Array)
+#8 C:\xampp\htdocs\crm\app\Controllers\App_Controller.php(101): model('App\\Models\\Sett...')
+#9 C:\xampp\htdocs\crm\app\Controllers\Security_Controller.php(21): App\Controllers\App_Controller->__construct()
+#10 C:\xampp\htdocs\crm\app\Controllers\Dashboard.php(11): App\Controllers\Security_Controller->__construct()
+#11 C:\xampp\htdocs\crm\system\CodeIgniter.php(903): App\Controllers\Dashboard->__construct()
+#12 C:\xampp\htdocs\crm\system\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+#13 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#14 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#15 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#16 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#17 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'fasccr1' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\crm\app\Models\Crud_model.php(28): CodeIgniter\Database\BaseConnection->query('SET sql_mode = ...')
+#3 C:\xampp\htdocs\crm\app\Models\Settings_model.php(11): App\Models\Crud_model->__construct('settings')
+#4 C:\xampp\htdocs\crm\system\Config\Factories.php(236): App\Models\Settings_model->__construct(NULL)
+#5 C:\xampp\htdocs\crm\system\Config\Factories.php(170): CodeIgniter\Config\Factories::createInstance('models', 'App\\Models\\Sett...', Array)
+#6 C:\xampp\htdocs\crm\system\Common.php(804): CodeIgniter\Config\Factories::__callStatic('models', Array)
+#7 C:\xampp\htdocs\crm\app\Controllers\App_Controller.php(101): model('App\\Models\\Sett...')
+#8 C:\xampp\htdocs\crm\app\Controllers\Security_Controller.php(21): App\Controllers\App_Controller->__construct()
+#9 C:\xampp\htdocs\crm\app\Controllers\Dashboard.php(11): App\Controllers\Security_Controller->__construct()
+#10 C:\xampp\htdocs\crm\system\CodeIgniter.php(903): App\Controllers\Dashboard->__construct()
+#11 C:\xampp\htdocs\crm\system\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+#12 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#14 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#15 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#16 {main}
+CRITICAL - 2025-12-09 06:01:48 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'fasccr1'
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Models\Crud_model.php(28): CodeIgniter\Database\BaseConnection->query('SET sql_mode = \'\'')
+ 3 APPPATH\Models\Settings_model.php(11): App\Models\Crud_model->__construct('settings')
+ 4 SYSTEMPATH\Config\Factories.php(236): App\Models\Settings_model->__construct(null)
+ 5 SYSTEMPATH\Config\Factories.php(170): CodeIgniter\Config\Factories::createInstance('models', 'App\\Models\\Settings_model', [...])
+ 6 SYSTEMPATH\Common.php(804): CodeIgniter\Config\Factories::__callStatic('models', [...])
+ 7 APPPATH\Controllers\App_Controller.php(101): model('App\\Models\\Settings_model')
+ 8 APPPATH\Controllers\Security_Controller.php(21): App\Controllers\App_Controller->__construct()
+ 9 APPPATH\Controllers\Dashboard.php(11): App\Controllers\Security_Controller->__construct()
+10 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Dashboard->__construct()
+11 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-12-09 07:42:01 --> ============================================
+ERROR - 2025-12-09 07:42:01 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:42:01 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => What is the price of the Zalonspa Website project?
+)
+
+ERROR - 2025-12-09 07:42:01 --> Request method: POST
+ERROR - 2025-12-09 07:42:01 --> ============================================
+ERROR - 2025-12-09 07:42:17 --> ============================================
+ERROR - 2025-12-09 07:42:17 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:42:17 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => how much invoiced for client easy padhai
+)
+
+ERROR - 2025-12-09 07:42:17 --> Request method: POST
+ERROR - 2025-12-09 07:42:17 --> ============================================
+ERROR - 2025-12-09 07:42:32 --> ============================================
+ERROR - 2025-12-09 07:42:32 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:42:32 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => How many project we have for Easy Padhai
+)
+
+ERROR - 2025-12-09 07:42:32 --> Request method: POST
+ERROR - 2025-12-09 07:42:32 --> ============================================
+ERROR - 2025-12-09 07:42:52 --> ============================================
+ERROR - 2025-12-09 07:42:52 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:42:52 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => How many project we have for "Easy Padhai"?
+)
+
+ERROR - 2025-12-09 07:42:52 --> Request method: POST
+ERROR - 2025-12-09 07:42:52 --> ============================================
+ERROR - 2025-12-09 07:43:08 --> ============================================
+ERROR - 2025-12-09 07:43:08 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:43:08 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => How many projects status "hold"?
+)
+
+ERROR - 2025-12-09 07:43:08 --> Request method: POST
+ERROR - 2025-12-09 07:43:08 --> ============================================
+ERROR - 2025-12-09 07:43:23 --> ============================================
+ERROR - 2025-12-09 07:43:23 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:43:23 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => How many projects status hold
+)
+
+ERROR - 2025-12-09 07:43:23 --> Request method: POST
+ERROR - 2025-12-09 07:43:23 --> ============================================
+ERROR - 2025-12-09 07:43:36 --> ============================================
+ERROR - 2025-12-09 07:43:36 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:43:36 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => How many invoices we have for "Fasc Ai Ventures Pvt. Ltd. "?
+)
+
+ERROR - 2025-12-09 07:43:36 --> Request method: POST
+ERROR - 2025-12-09 07:43:36 --> ============================================
+ERROR - 2025-12-09 07:43:49 --> ============================================
+ERROR - 2025-12-09 07:43:49 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:43:49 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => How many invoices we have for Fasc Ai Ventures
+)
+
+ERROR - 2025-12-09 07:43:49 --> Request method: POST
+ERROR - 2025-12-09 07:43:49 --> ============================================
+ERROR - 2025-12-09 07:44:00 --> ============================================
+ERROR - 2025-12-09 07:44:00 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:44:00 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => Total of invoices amount of Easy Padhai
+)
+
+ERROR - 2025-12-09 07:44:00 --> Request method: POST
+ERROR - 2025-12-09 07:44:00 --> ============================================
+ERROR - 2025-12-09 07:44:26 --> ============================================
+ERROR - 2025-12-09 07:44:26 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:44:26 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => Total of invoices amount of easy padhai
+)
+
+ERROR - 2025-12-09 07:44:26 --> Request method: POST
+ERROR - 2025-12-09 07:44:26 --> ============================================
+ERROR - 2025-12-09 07:44:39 --> ============================================
+ERROR - 2025-12-09 07:44:39 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:44:39 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => Total of invoices amount of "Easy Padhai"?
+)
+
+ERROR - 2025-12-09 07:44:39 --> Request method: POST
+ERROR - 2025-12-09 07:44:39 --> ============================================
+ERROR - 2025-12-09 07:44:51 --> ============================================
+ERROR - 2025-12-09 07:44:51 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:44:51 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => ow many projects are currently open?
+)
+
+ERROR - 2025-12-09 07:44:51 --> Request method: POST
+ERROR - 2025-12-09 07:44:51 --> ============================================
+ERROR - 2025-12-09 07:45:04 --> ============================================
+ERROR - 2025-12-09 07:45:04 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:45:04 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => How many projects are currently open?
+)
+
+ERROR - 2025-12-09 07:45:04 --> Request method: POST
+ERROR - 2025-12-09 07:45:04 --> ============================================
+ERROR - 2025-12-09 07:45:21 --> ============================================
+ERROR - 2025-12-09 07:45:21 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:45:21 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => How many invoices have been paid for Easy Padhai?
+)
+
+ERROR - 2025-12-09 07:45:21 --> Request method: POST
+ERROR - 2025-12-09 07:45:21 --> ============================================
+ERROR - 2025-12-09 07:45:39 --> ============================================
+ERROR - 2025-12-09 07:45:39 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:45:39 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => What is the total invoice amount for Fasc AI Ventures Pvt Ltd?
+)
+
+ERROR - 2025-12-09 07:45:39 --> Request method: POST
+ERROR - 2025-12-09 07:45:39 --> ============================================
+ERROR - 2025-12-09 07:45:52 --> ============================================
+ERROR - 2025-12-09 07:45:52 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:45:52 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => How many leads are marked as 'new'?
+)
+
+ERROR - 2025-12-09 07:45:52 --> Request method: POST
+ERROR - 2025-12-09 07:45:52 --> ============================================
+ERROR - 2025-12-09 07:46:09 --> ============================================
+ERROR - 2025-12-09 07:46:09 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:46:09 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => What is the price of the FASC AI Website Re-Design project?
+)
+
+ERROR - 2025-12-09 07:46:09 --> Request method: POST
+ERROR - 2025-12-09 07:46:09 --> ============================================
+ERROR - 2025-12-09 07:46:29 --> ============================================
+ERROR - 2025-12-09 07:46:29 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:46:29 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => How many clients currently have active projects?
+)
+
+ERROR - 2025-12-09 07:46:29 --> Request method: POST
+ERROR - 2025-12-09 07:46:29 --> ============================================
+ERROR - 2025-12-09 07:46:57 --> ============================================
+ERROR - 2025-12-09 07:46:57 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:46:57 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => How many invoices are overdue across all clients?
+)
+
+ERROR - 2025-12-09 07:46:57 --> Request method: POST
+ERROR - 2025-12-09 07:46:57 --> ============================================
+ERROR - 2025-12-09 07:47:11 --> ============================================
+ERROR - 2025-12-09 07:47:11 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:47:11 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => What is the sum of all invoice amounts this year?
+)
+
+ERROR - 2025-12-09 07:47:11 --> Request method: POST
+ERROR - 2025-12-09 07:47:11 --> ============================================
+ERROR - 2025-12-09 07:47:25 --> ============================================
+ERROR - 2025-12-09 07:47:25 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:47:25 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => How many projects are on hold status?
+)
+
+ERROR - 2025-12-09 07:47:25 --> Request method: POST
+ERROR - 2025-12-09 07:47:25 --> ============================================
+ERROR - 2025-12-09 07:47:49 --> ============================================
+ERROR - 2025-12-09 07:47:49 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:47:49 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => How many employees are assigned to the Easy Padhai project?
+)
+
+ERROR - 2025-12-09 07:47:49 --> Request method: POST
+ERROR - 2025-12-09 07:47:49 --> ============================================
+ERROR - 2025-12-09 07:48:03 --> ============================================
+ERROR - 2025-12-09 07:48:03 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:48:03 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => ow many unpaid invoices does the client Blue Bells have?
+)
+
+ERROR - 2025-12-09 07:48:03 --> Request method: POST
+ERROR - 2025-12-09 07:48:03 --> ============================================
+ERROR - 2025-12-09 07:48:35 --> ============================================
+ERROR - 2025-12-09 07:48:35 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:48:35 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => How many unpaid invoices does the client Blue Bells have?
+)
+
+ERROR - 2025-12-09 07:48:35 --> Request method: POST
+ERROR - 2025-12-09 07:48:35 --> ============================================
+ERROR - 2025-12-09 07:48:52 --> ============================================
+ERROR - 2025-12-09 07:48:52 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:48:52 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => What is the average invoice amount for client Universal Pharmacy?
+)
+
+ERROR - 2025-12-09 07:48:52 --> Request method: POST
+ERROR - 2025-12-09 07:48:52 --> ============================================
+ERROR - 2025-12-09 07:49:07 --> ============================================
+ERROR - 2025-12-09 07:49:07 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:49:07 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => ow many projects were completed last month?
+)
+
+ERROR - 2025-12-09 07:49:07 --> Request method: POST
+ERROR - 2025-12-09 07:49:07 --> ============================================
+ERROR - 2025-12-09 07:49:22 --> ============================================
+ERROR - 2025-12-09 07:49:22 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:49:22 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => How many leads have converted to clients this quarter?
+)
+
+ERROR - 2025-12-09 07:49:22 --> Request method: POST
+ERROR - 2025-12-09 07:49:22 --> ============================================
+ERROR - 2025-12-09 07:49:39 --> ============================================
+ERROR - 2025-12-09 07:49:39 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:49:39 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => What is the price of the Mobile Application Web New Features Enhancements project?
+)
+
+ERROR - 2025-12-09 07:49:39 --> Request method: POST
+ERROR - 2025-12-09 07:49:39 --> ============================================
+ERROR - 2025-12-09 07:49:52 --> ============================================
+ERROR - 2025-12-09 07:49:52 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:49:52 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => How many invoices were generated this month?
+)
+
+ERROR - 2025-12-09 07:49:52 --> Request method: POST
+ERROR - 2025-12-09 07:49:52 --> ============================================
+ERROR - 2025-12-09 07:50:03 --> ============================================
+ERROR - 2025-12-09 07:50:03 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:50:03 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => How many subscription plans are active?
+)
+
+ERROR - 2025-12-09 07:50:03 --> Request method: POST
+ERROR - 2025-12-09 07:50:03 --> ============================================
+ERROR - 2025-12-09 07:50:14 --> ============================================
+ERROR - 2025-12-09 07:50:14 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:50:14 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => How many clients have multiple projects ongoing?
+)
+
+ERROR - 2025-12-09 07:50:14 --> Request method: POST
+ERROR - 2025-12-09 07:50:14 --> ============================================
+ERROR - 2025-12-09 07:50:30 --> ============================================
+ERROR - 2025-12-09 07:50:30 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 07:50:30 --> POST data: Array
+(
+    [fasc_csrf_token] => c94a4a1b4f1e2df2edc2ff14ece56dca
+    [message] => What is the total revenue generated from all projects this year?
+)
+
+ERROR - 2025-12-09 07:50:30 --> Request method: POST
+ERROR - 2025-12-09 07:50:30 --> ============================================
+ERROR - 2025-12-09 08:10:39 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'fasccrm1', 3306, '', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\crm\app\Models\Crud_model.php(28): CodeIgniter\Database\BaseConnection->query('SET sql_mode = ...')
+#4 C:\xampp\htdocs\crm\app\Models\Settings_model.php(11): App\Models\Crud_model->__construct('settings')
+#5 C:\xampp\htdocs\crm\system\Config\Factories.php(236): App\Models\Settings_model->__construct(NULL)
+#6 C:\xampp\htdocs\crm\system\Config\Factories.php(170): CodeIgniter\Config\Factories::createInstance('models', 'App\\Models\\Sett...', Array)
+#7 C:\xampp\htdocs\crm\system\Common.php(804): CodeIgniter\Config\Factories::__callStatic('models', Array)
+#8 C:\xampp\htdocs\crm\app\Controllers\App_Controller.php(101): model('App\\Models\\Sett...')
+#9 C:\xampp\htdocs\crm\app\Controllers\Security_Controller.php(21): App\Controllers\App_Controller->__construct()
+#10 C:\xampp\htdocs\crm\app\Controllers\Messages.php(8): App\Controllers\Security_Controller->__construct()
+#11 C:\xampp\htdocs\crm\system\CodeIgniter.php(903): App\Controllers\Messages->__construct()
+#12 C:\xampp\htdocs\crm\system\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+#13 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#14 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#15 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#16 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#17 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\crm\app\Models\Crud_model.php(28): CodeIgniter\Database\BaseConnection->query('SET sql_mode = ...')
+#3 C:\xampp\htdocs\crm\app\Models\Settings_model.php(11): App\Models\Crud_model->__construct('settings')
+#4 C:\xampp\htdocs\crm\system\Config\Factories.php(236): App\Models\Settings_model->__construct(NULL)
+#5 C:\xampp\htdocs\crm\system\Config\Factories.php(170): CodeIgniter\Config\Factories::createInstance('models', 'App\\Models\\Sett...', Array)
+#6 C:\xampp\htdocs\crm\system\Common.php(804): CodeIgniter\Config\Factories::__callStatic('models', Array)
+#7 C:\xampp\htdocs\crm\app\Controllers\App_Controller.php(101): model('App\\Models\\Sett...')
+#8 C:\xampp\htdocs\crm\app\Controllers\Security_Controller.php(21): App\Controllers\App_Controller->__construct()
+#9 C:\xampp\htdocs\crm\app\Controllers\Messages.php(8): App\Controllers\Security_Controller->__construct()
+#10 C:\xampp\htdocs\crm\system\CodeIgniter.php(903): App\Controllers\Messages->__construct()
+#11 C:\xampp\htdocs\crm\system\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+#12 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#14 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#15 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#16 {main}
+CRITICAL - 2025-12-09 08:10:39 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: messages/count_notifications]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Models\Crud_model.php(28): CodeIgniter\Database\BaseConnection->query('SET sql_mode = \'\'')
+ 3 APPPATH\Models\Settings_model.php(11): App\Models\Crud_model->__construct('settings')
+ 4 SYSTEMPATH\Config\Factories.php(236): App\Models\Settings_model->__construct(null)
+ 5 SYSTEMPATH\Config\Factories.php(170): CodeIgniter\Config\Factories::createInstance('models', 'App\\Models\\Settings_model', [...])
+ 6 SYSTEMPATH\Common.php(804): CodeIgniter\Config\Factories::__callStatic('models', [...])
+ 7 APPPATH\Controllers\App_Controller.php(101): model('App\\Models\\Settings_model')
+ 8 APPPATH\Controllers\Security_Controller.php(21): App\Controllers\App_Controller->__construct()
+ 9 APPPATH\Controllers\Messages.php(8): App\Controllers\Security_Controller->__construct()
+10 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Messages->__construct()
+11 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-12-09 08:11:02 --> ============================================
+ERROR - 2025-12-09 08:11:02 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:11:02 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => What is the price of the Zalonspa Website project?
+)
+
+ERROR - 2025-12-09 08:11:02 --> Request method: POST
+ERROR - 2025-12-09 08:11:02 --> ============================================
+ERROR - 2025-12-09 08:11:33 --> ============================================
+ERROR - 2025-12-09 08:11:33 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:11:33 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => What is the price of the Zalonspa Website project?
+)
+
+ERROR - 2025-12-09 08:11:33 --> Request method: POST
+ERROR - 2025-12-09 08:11:33 --> ============================================
+ERROR - 2025-12-09 08:11:47 --> ============================================
+ERROR - 2025-12-09 08:11:47 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:11:47 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => What is the price of the Zalonspa Website project?
+)
+
+ERROR - 2025-12-09 08:11:47 --> Request method: POST
+ERROR - 2025-12-09 08:11:47 --> ============================================
+ERROR - 2025-12-09 08:13:18 --> ============================================
+ERROR - 2025-12-09 08:13:18 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:13:18 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => What is the price of the Zalonspa Website project?
+)
+
+ERROR - 2025-12-09 08:13:18 --> Request method: POST
+ERROR - 2025-12-09 08:13:18 --> ============================================
+ERROR - 2025-12-09 08:13:28 --> ============================================
+ERROR - 2025-12-09 08:13:28 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:13:28 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => how much invoiced for client easy padhai
+)
+
+ERROR - 2025-12-09 08:13:28 --> Request method: POST
+ERROR - 2025-12-09 08:13:28 --> ============================================
+ERROR - 2025-12-09 08:13:42 --> ============================================
+ERROR - 2025-12-09 08:13:42 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:13:42 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many project we have for Easy Padhai
+)
+
+ERROR - 2025-12-09 08:13:42 --> Request method: POST
+ERROR - 2025-12-09 08:13:42 --> ============================================
+ERROR - 2025-12-09 08:13:56 --> ============================================
+ERROR - 2025-12-09 08:13:56 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:13:56 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many project we have for "Easy Padhai"?
+)
+
+ERROR - 2025-12-09 08:13:56 --> Request method: POST
+ERROR - 2025-12-09 08:13:56 --> ============================================
+ERROR - 2025-12-09 08:14:06 --> ============================================
+ERROR - 2025-12-09 08:14:06 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:14:06 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many projects status "hold"?
+)
+
+ERROR - 2025-12-09 08:14:06 --> Request method: POST
+ERROR - 2025-12-09 08:14:06 --> ============================================
+ERROR - 2025-12-09 08:14:17 --> ============================================
+ERROR - 2025-12-09 08:14:17 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:14:17 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many projects status hold
+)
+
+ERROR - 2025-12-09 08:14:17 --> Request method: POST
+ERROR - 2025-12-09 08:14:17 --> ============================================
+ERROR - 2025-12-09 08:14:30 --> ============================================
+ERROR - 2025-12-09 08:14:30 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:14:30 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many invoices we have for "Fasc Ai Ventures Pvt. Ltd. "?
+)
+
+ERROR - 2025-12-09 08:14:30 --> Request method: POST
+ERROR - 2025-12-09 08:14:30 --> ============================================
+ERROR - 2025-12-09 08:14:40 --> ============================================
+ERROR - 2025-12-09 08:14:40 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:14:40 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many invoices we have for Fasc Ai Ventures
+)
+
+ERROR - 2025-12-09 08:14:40 --> Request method: POST
+ERROR - 2025-12-09 08:14:40 --> ============================================
+ERROR - 2025-12-09 08:14:51 --> ============================================
+ERROR - 2025-12-09 08:14:51 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:14:51 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => Total of invoices amount of Easy Padhai
+)
+
+ERROR - 2025-12-09 08:14:51 --> Request method: POST
+ERROR - 2025-12-09 08:14:51 --> ============================================
+ERROR - 2025-12-09 08:15:07 --> ============================================
+ERROR - 2025-12-09 08:15:07 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:15:07 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => Total of invoices amount of easy padhai
+)
+
+ERROR - 2025-12-09 08:15:07 --> Request method: POST
+ERROR - 2025-12-09 08:15:07 --> ============================================
+ERROR - 2025-12-09 08:15:18 --> ============================================
+ERROR - 2025-12-09 08:15:18 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:15:18 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => Total of invoices amount of "Easy Padhai"?
+)
+
+ERROR - 2025-12-09 08:15:18 --> Request method: POST
+ERROR - 2025-12-09 08:15:18 --> ============================================
+ERROR - 2025-12-09 08:15:29 --> ============================================
+ERROR - 2025-12-09 08:15:29 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:15:29 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many projects are currently open?
+)
+
+ERROR - 2025-12-09 08:15:29 --> Request method: POST
+ERROR - 2025-12-09 08:15:29 --> ============================================
+ERROR - 2025-12-09 08:15:40 --> ============================================
+ERROR - 2025-12-09 08:15:40 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:15:40 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many invoices have been paid for Easy Padhai?
+)
+
+ERROR - 2025-12-09 08:15:40 --> Request method: POST
+ERROR - 2025-12-09 08:15:40 --> ============================================
+ERROR - 2025-12-09 08:15:52 --> ============================================
+ERROR - 2025-12-09 08:15:52 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:15:52 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => What is the total invoice amount for Fasc AI Ventures Pvt Ltd?
+)
+
+ERROR - 2025-12-09 08:15:52 --> Request method: POST
+ERROR - 2025-12-09 08:15:52 --> ============================================
+ERROR - 2025-12-09 08:16:02 --> ============================================
+ERROR - 2025-12-09 08:16:02 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:16:02 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many leads are marked as 'new'?
+)
+
+ERROR - 2025-12-09 08:16:02 --> Request method: POST
+ERROR - 2025-12-09 08:16:02 --> ============================================
+ERROR - 2025-12-09 08:16:12 --> ============================================
+ERROR - 2025-12-09 08:16:12 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:16:12 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => What is the price of the FASC AI Website Re-Design project?
+)
+
+ERROR - 2025-12-09 08:16:12 --> Request method: POST
+ERROR - 2025-12-09 08:16:12 --> ============================================
+ERROR - 2025-12-09 08:16:25 --> ============================================
+ERROR - 2025-12-09 08:16:25 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:16:25 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many clients currently have active projects?
+)
+
+ERROR - 2025-12-09 08:16:25 --> Request method: POST
+ERROR - 2025-12-09 08:16:25 --> ============================================
+ERROR - 2025-12-09 08:16:37 --> ============================================
+ERROR - 2025-12-09 08:16:37 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:16:37 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many invoices are overdue across all clients?
+)
+
+ERROR - 2025-12-09 08:16:37 --> Request method: POST
+ERROR - 2025-12-09 08:16:37 --> ============================================
+ERROR - 2025-12-09 08:16:53 --> ============================================
+ERROR - 2025-12-09 08:16:53 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:16:53 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => What is the sum of all invoice amounts this year?
+)
+
+ERROR - 2025-12-09 08:16:53 --> Request method: POST
+ERROR - 2025-12-09 08:16:53 --> ============================================
+ERROR - 2025-12-09 08:17:05 --> ============================================
+ERROR - 2025-12-09 08:17:05 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:17:05 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many projects are on hold status?
+)
+
+ERROR - 2025-12-09 08:17:05 --> Request method: POST
+ERROR - 2025-12-09 08:17:05 --> ============================================
+ERROR - 2025-12-09 08:17:15 --> ============================================
+ERROR - 2025-12-09 08:17:15 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:17:15 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many employees are assigned to the Easy Padhai project?
+)
+
+ERROR - 2025-12-09 08:17:15 --> Request method: POST
+ERROR - 2025-12-09 08:17:15 --> ============================================
+ERROR - 2025-12-09 08:17:25 --> ============================================
+ERROR - 2025-12-09 08:17:25 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:17:25 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many unpaid invoices does the client Blue Bells have?
+)
+
+ERROR - 2025-12-09 08:17:25 --> Request method: POST
+ERROR - 2025-12-09 08:17:25 --> ============================================
+ERROR - 2025-12-09 08:17:39 --> ============================================
+ERROR - 2025-12-09 08:17:39 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:17:39 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => What is the average invoice amount for client Universal Pharmacy?
+)
+
+ERROR - 2025-12-09 08:17:39 --> Request method: POST
+ERROR - 2025-12-09 08:17:39 --> ============================================
+ERROR - 2025-12-09 08:17:49 --> ============================================
+ERROR - 2025-12-09 08:17:49 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:17:49 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many projects were completed last month?
+)
+
+ERROR - 2025-12-09 08:17:49 --> Request method: POST
+ERROR - 2025-12-09 08:17:49 --> ============================================
+ERROR - 2025-12-09 08:18:00 --> ============================================
+ERROR - 2025-12-09 08:18:00 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:18:00 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many leads have converted to clients this quarter?
+)
+
+ERROR - 2025-12-09 08:18:00 --> Request method: POST
+ERROR - 2025-12-09 08:18:00 --> ============================================
+ERROR - 2025-12-09 08:18:11 --> ============================================
+ERROR - 2025-12-09 08:18:11 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:18:11 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => What is the price of the Mobile Application Web New Features Enhancements project?
+)
+
+ERROR - 2025-12-09 08:18:11 --> Request method: POST
+ERROR - 2025-12-09 08:18:11 --> ============================================
+ERROR - 2025-12-09 08:18:23 --> ============================================
+ERROR - 2025-12-09 08:18:23 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:18:23 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many invoices were generated this month?
+)
+
+ERROR - 2025-12-09 08:18:23 --> Request method: POST
+ERROR - 2025-12-09 08:18:23 --> ============================================
+ERROR - 2025-12-09 08:18:35 --> ============================================
+ERROR - 2025-12-09 08:18:35 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:18:35 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many subscription plans are active?
+)
+
+ERROR - 2025-12-09 08:18:35 --> Request method: POST
+ERROR - 2025-12-09 08:18:35 --> ============================================
+ERROR - 2025-12-09 08:18:45 --> ============================================
+ERROR - 2025-12-09 08:18:45 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:18:45 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many clients have multiple projects ongoing?
+)
+
+ERROR - 2025-12-09 08:18:45 --> Request method: POST
+ERROR - 2025-12-09 08:18:45 --> ============================================
+ERROR - 2025-12-09 08:18:56 --> ============================================
+ERROR - 2025-12-09 08:18:56 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:18:56 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => What is the total revenue generated from all projects this year?
+)
+
+ERROR - 2025-12-09 08:18:56 --> Request method: POST
+ERROR - 2025-12-09 08:18:56 --> ============================================
+ERROR - 2025-12-09 08:45:54 --> ============================================
+ERROR - 2025-12-09 08:45:54 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:45:54 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => What is the price of the Zalonspa Website project?
+)
+
+ERROR - 2025-12-09 08:45:54 --> Request method: POST
+ERROR - 2025-12-09 08:45:54 --> ============================================
+ERROR - 2025-12-09 08:46:27 --> ============================================
+ERROR - 2025-12-09 08:46:27 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:46:27 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => Total of invoices amount of Easy Padhai
+)
+
+ERROR - 2025-12-09 08:46:27 --> Request method: POST
+ERROR - 2025-12-09 08:46:27 --> ============================================
+ERROR - 2025-12-09 08:46:49 --> ============================================
+ERROR - 2025-12-09 08:46:49 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:46:49 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many project we have for Easy Padhai
+)
+
+ERROR - 2025-12-09 08:46:49 --> Request method: POST
+ERROR - 2025-12-09 08:46:49 --> ============================================
+ERROR - 2025-12-09 08:47:06 --> ============================================
+ERROR - 2025-12-09 08:47:06 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:47:06 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many project we have for "Easy Padhai"?
+)
+
+ERROR - 2025-12-09 08:47:06 --> Request method: POST
+ERROR - 2025-12-09 08:47:06 --> ============================================
+ERROR - 2025-12-09 08:47:18 --> ============================================
+ERROR - 2025-12-09 08:47:18 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:47:18 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => how much invoiced for client easy padhai
+)
+
+ERROR - 2025-12-09 08:47:18 --> Request method: POST
+ERROR - 2025-12-09 08:47:18 --> ============================================
+ERROR - 2025-12-09 08:47:36 --> ============================================
+ERROR - 2025-12-09 08:47:36 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:47:36 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many projects status "hold"?
+)
+
+ERROR - 2025-12-09 08:47:36 --> Request method: POST
+ERROR - 2025-12-09 08:47:36 --> ============================================
+ERROR - 2025-12-09 08:50:05 --> ============================================
+ERROR - 2025-12-09 08:50:05 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:50:05 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => What is the total revenue generated from all projects this year?
+)
+
+ERROR - 2025-12-09 08:50:05 --> Request method: POST
+ERROR - 2025-12-09 08:50:05 --> ============================================
+ERROR - 2025-12-09 08:53:08 --> ============================================
+ERROR - 2025-12-09 08:53:08 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:53:08 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => What is the price of the Zalonspa Website project?
+)
+
+ERROR - 2025-12-09 08:53:08 --> Request method: POST
+ERROR - 2025-12-09 08:53:08 --> ============================================
+ERROR - 2025-12-09 08:53:21 --> ============================================
+ERROR - 2025-12-09 08:53:21 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:53:21 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How much invoiced for client Easy Padhai
+)
+
+ERROR - 2025-12-09 08:53:21 --> Request method: POST
+ERROR - 2025-12-09 08:53:21 --> ============================================
+ERROR - 2025-12-09 08:53:33 --> ============================================
+ERROR - 2025-12-09 08:53:33 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:53:33 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many project we have for Easy Padhai
+)
+
+ERROR - 2025-12-09 08:53:33 --> Request method: POST
+ERROR - 2025-12-09 08:53:33 --> ============================================
+ERROR - 2025-12-09 08:53:49 --> ============================================
+ERROR - 2025-12-09 08:53:49 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:53:49 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many projects status "hold"?
+)
+
+ERROR - 2025-12-09 08:53:49 --> Request method: POST
+ERROR - 2025-12-09 08:53:49 --> ============================================
+ERROR - 2025-12-09 08:53:59 --> ============================================
+ERROR - 2025-12-09 08:53:59 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:53:59 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many projects are currently open?
+)
+
+ERROR - 2025-12-09 08:53:59 --> Request method: POST
+ERROR - 2025-12-09 08:53:59 --> ============================================
+ERROR - 2025-12-09 08:54:10 --> ============================================
+ERROR - 2025-12-09 08:54:10 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:54:10 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many projects are completed?
+)
+
+ERROR - 2025-12-09 08:54:10 --> Request method: POST
+ERROR - 2025-12-09 08:54:10 --> ============================================
+ERROR - 2025-12-09 08:54:21 --> ============================================
+ERROR - 2025-12-09 08:54:21 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:54:21 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many invoices have been paid for Easy Padhai?
+)
+
+ERROR - 2025-12-09 08:54:21 --> Request method: POST
+ERROR - 2025-12-09 08:54:21 --> ============================================
+ERROR - 2025-12-09 08:54:33 --> ============================================
+ERROR - 2025-12-09 08:54:33 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:54:33 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many invoices are overdue across all clients?
+)
+
+ERROR - 2025-12-09 08:54:33 --> Request method: POST
+ERROR - 2025-12-09 08:54:33 --> ============================================
+ERROR - 2025-12-09 08:54:48 --> ============================================
+ERROR - 2025-12-09 08:54:48 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:54:48 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => What is the sum of all invoice amounts this year?
+)
+
+ERROR - 2025-12-09 08:54:48 --> Request method: POST
+ERROR - 2025-12-09 08:54:48 --> ============================================
+ERROR - 2025-12-09 08:54:59 --> ============================================
+ERROR - 2025-12-09 08:54:59 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:54:59 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many projects are on hold status?
+)
+
+ERROR - 2025-12-09 08:54:59 --> Request method: POST
+ERROR - 2025-12-09 08:54:59 --> ============================================
+ERROR - 2025-12-09 08:55:13 --> ============================================
+ERROR - 2025-12-09 08:55:13 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:55:13 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => What is the total revenue generated from all projects this year?
+)
+
+ERROR - 2025-12-09 08:55:13 --> Request method: POST
+ERROR - 2025-12-09 08:55:13 --> ============================================
+ERROR - 2025-12-09 08:55:25 --> ============================================
+ERROR - 2025-12-09 08:55:25 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:55:25 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => What is the price of the Mobile Application Web New Features Enhancements project?
+)
+
+ERROR - 2025-12-09 08:55:25 --> Request method: POST
+ERROR - 2025-12-09 08:55:25 --> ============================================
+ERROR - 2025-12-09 08:55:36 --> ============================================
+ERROR - 2025-12-09 08:55:36 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 08:55:36 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => What is the price of the FASC AI Website Re-Design project?
+)
+
+ERROR - 2025-12-09 08:55:36 --> Request method: POST
+ERROR - 2025-12-09 08:55:36 --> ============================================
+ERROR - 2025-12-09 09:07:31 --> ============================================
+ERROR - 2025-12-09 09:07:31 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:07:31 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => What is the price of the Zalonspa Website project?
+)
+
+ERROR - 2025-12-09 09:07:31 --> Request method: POST
+ERROR - 2025-12-09 09:07:31 --> ============================================
+ERROR - 2025-12-09 09:07:47 --> ============================================
+ERROR - 2025-12-09 09:07:47 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:07:47 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => What is the price of the Mobile Application Web New Features Enhancements project?
+)
+
+ERROR - 2025-12-09 09:07:47 --> Request method: POST
+ERROR - 2025-12-09 09:07:47 --> ============================================
+ERROR - 2025-12-09 09:07:59 --> ============================================
+ERROR - 2025-12-09 09:07:59 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:07:59 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => What is the price of the FASC AI Website Re-Design project?
+)
+
+ERROR - 2025-12-09 09:07:59 --> Request method: POST
+ERROR - 2025-12-09 09:07:59 --> ============================================
+ERROR - 2025-12-09 09:08:14 --> ============================================
+ERROR - 2025-12-09 09:08:14 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:08:14 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many project(s) we have for Easy Padhai?
+)
+
+ERROR - 2025-12-09 09:08:14 --> Request method: POST
+ERROR - 2025-12-09 09:08:14 --> ============================================
+ERROR - 2025-12-09 09:08:28 --> ============================================
+ERROR - 2025-12-09 09:08:28 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:08:28 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many projects status "hold"?
+)
+
+ERROR - 2025-12-09 09:08:28 --> Request method: POST
+ERROR - 2025-12-09 09:08:28 --> ============================================
+ERROR - 2025-12-09 09:08:39 --> ============================================
+ERROR - 2025-12-09 09:08:39 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:08:39 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many projects are currently open?
+)
+
+ERROR - 2025-12-09 09:08:39 --> Request method: POST
+ERROR - 2025-12-09 09:08:39 --> ============================================
+ERROR - 2025-12-09 09:08:50 --> ============================================
+ERROR - 2025-12-09 09:08:50 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:08:50 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many projects are completed?
+)
+
+ERROR - 2025-12-09 09:08:50 --> Request method: POST
+ERROR - 2025-12-09 09:08:50 --> ============================================
+ERROR - 2025-12-09 09:09:01 --> ============================================
+ERROR - 2025-12-09 09:09:01 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:09:01 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many invoices have been paid for Easy Padhai?
+)
+
+ERROR - 2025-12-09 09:09:01 --> Request method: POST
+ERROR - 2025-12-09 09:09:01 --> ============================================
+ERROR - 2025-12-09 09:14:38 --> ============================================
+ERROR - 2025-12-09 09:14:38 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:14:38 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => What is the price of the Zalonspa Website project?
+)
+
+ERROR - 2025-12-09 09:14:38 --> Request method: POST
+ERROR - 2025-12-09 09:14:38 --> ============================================
+ERROR - 2025-12-09 09:14:49 --> ============================================
+ERROR - 2025-12-09 09:14:49 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:14:49 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => What is the price of the Mobile Application Web New Features Enhancements project?
+)
+
+ERROR - 2025-12-09 09:14:49 --> Request method: POST
+ERROR - 2025-12-09 09:14:49 --> ============================================
+ERROR - 2025-12-09 09:15:01 --> ============================================
+ERROR - 2025-12-09 09:15:01 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:15:01 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => What is the price of the FASC AI Website Re-Design project?
+)
+
+ERROR - 2025-12-09 09:15:01 --> Request method: POST
+ERROR - 2025-12-09 09:15:01 --> ============================================
+ERROR - 2025-12-09 09:15:12 --> ============================================
+ERROR - 2025-12-09 09:15:12 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:15:12 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many project(s) we have for Easy Padhai?
+)
+
+ERROR - 2025-12-09 09:15:12 --> Request method: POST
+ERROR - 2025-12-09 09:15:12 --> ============================================
+ERROR - 2025-12-09 09:15:23 --> ============================================
+ERROR - 2025-12-09 09:15:23 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:15:23 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many projects status "hold"?
+)
+
+ERROR - 2025-12-09 09:15:23 --> Request method: POST
+ERROR - 2025-12-09 09:15:23 --> ============================================
+ERROR - 2025-12-09 09:15:41 --> ============================================
+ERROR - 2025-12-09 09:15:41 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:15:41 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many projects are currently open?
+)
+
+ERROR - 2025-12-09 09:15:41 --> Request method: POST
+ERROR - 2025-12-09 09:15:41 --> ============================================
+ERROR - 2025-12-09 09:15:52 --> ============================================
+ERROR - 2025-12-09 09:15:52 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:15:52 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many projects are completed?
+)
+
+ERROR - 2025-12-09 09:15:52 --> Request method: POST
+ERROR - 2025-12-09 09:15:52 --> ============================================
+ERROR - 2025-12-09 09:16:02 --> ============================================
+ERROR - 2025-12-09 09:16:02 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:16:02 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many invoices have been paid for Easy Padhai?
+)
+
+ERROR - 2025-12-09 09:16:02 --> Request method: POST
+ERROR - 2025-12-09 09:16:02 --> ============================================
+ERROR - 2025-12-09 09:27:13 --> ============================================
+ERROR - 2025-12-09 09:27:13 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:27:13 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => What is the price of the Zalonspa Website project?
+)
+
+ERROR - 2025-12-09 09:27:13 --> Request method: POST
+ERROR - 2025-12-09 09:27:13 --> ============================================
+ERROR - 2025-12-09 09:27:26 --> ============================================
+ERROR - 2025-12-09 09:27:26 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:27:26 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many projects status "hold"?
+)
+
+ERROR - 2025-12-09 09:27:26 --> Request method: POST
+ERROR - 2025-12-09 09:27:26 --> ============================================
+ERROR - 2025-12-09 09:27:40 --> ============================================
+ERROR - 2025-12-09 09:27:40 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:27:40 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => What is the price of the Mobile Application Web New Features Enhancements project?
+)
+
+ERROR - 2025-12-09 09:27:40 --> Request method: POST
+ERROR - 2025-12-09 09:27:40 --> ============================================
+ERROR - 2025-12-09 09:27:53 --> ============================================
+ERROR - 2025-12-09 09:27:53 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:27:53 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many projects are completed?
+)
+
+ERROR - 2025-12-09 09:27:53 --> Request method: POST
+ERROR - 2025-12-09 09:27:53 --> ============================================
+ERROR - 2025-12-09 09:38:06 --> ============================================
+ERROR - 2025-12-09 09:38:06 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:38:06 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => What is the price of the Zalonspa Website project?
+)
+
+ERROR - 2025-12-09 09:38:06 --> Request method: POST
+ERROR - 2025-12-09 09:38:06 --> ============================================
+ERROR - 2025-12-09 09:38:19 --> ============================================
+ERROR - 2025-12-09 09:38:19 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:38:19 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => how much invoiced for client easy padhai
+)
+
+ERROR - 2025-12-09 09:38:19 --> Request method: POST
+ERROR - 2025-12-09 09:38:19 --> ============================================
+ERROR - 2025-12-09 09:38:32 --> ============================================
+ERROR - 2025-12-09 09:38:32 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:38:32 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many project we have for Easy Padhai
+)
+
+ERROR - 2025-12-09 09:38:32 --> Request method: POST
+ERROR - 2025-12-09 09:38:32 --> ============================================
+ERROR - 2025-12-09 09:38:48 --> ============================================
+ERROR - 2025-12-09 09:38:48 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:38:48 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many project we have for Easy Padhai
+)
+
+ERROR - 2025-12-09 09:38:48 --> Request method: POST
+ERROR - 2025-12-09 09:38:48 --> ============================================
+ERROR - 2025-12-09 09:39:01 --> ============================================
+ERROR - 2025-12-09 09:39:01 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:39:01 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many projects status "hold"?
+)
+
+ERROR - 2025-12-09 09:39:01 --> Request method: POST
+ERROR - 2025-12-09 09:39:01 --> ============================================
+ERROR - 2025-12-09 09:39:55 --> ============================================
+ERROR - 2025-12-09 09:39:55 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:39:55 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many projects status hold
+)
+
+ERROR - 2025-12-09 09:39:55 --> Request method: POST
+ERROR - 2025-12-09 09:39:55 --> ============================================
+ERROR - 2025-12-09 09:40:21 --> ============================================
+ERROR - 2025-12-09 09:40:21 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:40:21 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => How many invoices we have for "Fasc Ai Ventures Pvt. Ltd. "?
+)
+
+ERROR - 2025-12-09 09:40:21 --> Request method: POST
+ERROR - 2025-12-09 09:40:21 --> ============================================
+ERROR - 2025-12-09 09:40:41 --> ============================================
+ERROR - 2025-12-09 09:40:41 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:40:41 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => how many project status open
+)
+
+ERROR - 2025-12-09 09:40:41 --> Request method: POST
+ERROR - 2025-12-09 09:40:41 --> ============================================
+ERROR - 2025-12-09 09:40:59 --> ============================================
+ERROR - 2025-12-09 09:40:59 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:40:59 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => how many project status completed
+)
+
+ERROR - 2025-12-09 09:40:59 --> Request method: POST
+ERROR - 2025-12-09 09:40:59 --> ============================================
+ERROR - 2025-12-09 09:41:15 --> ============================================
+ERROR - 2025-12-09 09:41:15 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:41:15 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => it's on hold
+)
+
+ERROR - 2025-12-09 09:41:15 --> Request method: POST
+ERROR - 2025-12-09 09:41:15 --> ============================================
+ERROR - 2025-12-09 09:41:23 --> ============================================
+ERROR - 2025-12-09 09:41:23 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:41:23 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => how many projects on hold
+)
+
+ERROR - 2025-12-09 09:41:23 --> Request method: POST
+ERROR - 2025-12-09 09:41:23 --> ============================================
+ERROR - 2025-12-09 09:41:56 --> ============================================
+ERROR - 2025-12-09 09:41:56 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:41:56 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => projects Hai status hold
+)
+
+ERROR - 2025-12-09 09:41:56 --> Request method: POST
+ERROR - 2025-12-09 09:41:56 --> ============================================
+ERROR - 2025-12-09 09:42:24 --> ============================================
+ERROR - 2025-12-09 09:42:24 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:42:24 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => kitne project completed hai
+)
+
+ERROR - 2025-12-09 09:42:24 --> Request method: POST
+ERROR - 2025-12-09 09:42:24 --> ============================================
+ERROR - 2025-12-09 09:42:34 --> ============================================
+ERROR - 2025-12-09 09:42:34 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:42:34 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => kitne project open hai
+)
+
+ERROR - 2025-12-09 09:42:34 --> Request method: POST
+ERROR - 2025-12-09 09:42:34 --> ============================================
+ERROR - 2025-12-09 09:42:53 --> ============================================
+ERROR - 2025-12-09 09:42:53 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:42:53 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => project Hain iji padhaai ke
+)
+
+ERROR - 2025-12-09 09:42:53 --> Request method: POST
+ERROR - 2025-12-09 09:42:53 --> ============================================
+ERROR - 2025-12-09 09:43:02 --> ============================================
+ERROR - 2025-12-09 09:43:02 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:43:02 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => kitne project Hain iji padhaai ke
+)
+
+ERROR - 2025-12-09 09:43:02 --> Request method: POST
+ERROR - 2025-12-09 09:43:02 --> ============================================
+ERROR - 2025-12-09 09:43:13 --> ============================================
+ERROR - 2025-12-09 09:43:13 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:43:13 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => how many tasks for fast a ventures Private Limited
+)
+
+ERROR - 2025-12-09 09:43:13 --> Request method: POST
+ERROR - 2025-12-09 09:43:13 --> ============================================
+ERROR - 2025-12-09 09:44:24 --> ============================================
+ERROR - 2025-12-09 09:44:24 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:44:24 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => easy padhaai
+)
+
+ERROR - 2025-12-09 09:44:24 --> Request method: POST
+ERROR - 2025-12-09 09:44:24 --> ============================================
+ERROR - 2025-12-09 09:44:42 --> ============================================
+ERROR - 2025-12-09 09:44:42 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:44:42 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => how many projects we have for easy padhaai
+)
+
+ERROR - 2025-12-09 09:44:42 --> Request method: POST
+ERROR - 2025-12-09 09:44:42 --> ============================================
+ERROR - 2025-12-09 09:45:06 --> ============================================
+ERROR - 2025-12-09 09:45:06 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 09:45:06 --> POST data: Array
+(
+    [fasc_csrf_token] => fbd7ff4a06efe381316416faef1bf300
+    [message] => how many projects we have for easy padhai
+)
+
+ERROR - 2025-12-09 09:45:06 --> Request method: POST
+ERROR - 2025-12-09 09:45:06 --> ============================================
+ERROR - 2025-12-09 10:57:34 --> ============================================
+ERROR - 2025-12-09 10:57:34 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 10:57:34 --> POST data: Array
+(
+    [fasc_csrf_token] => 4c3253c7476490a83efd20774ddb6884
+    [message] => hi
+)
+
+ERROR - 2025-12-09 10:57:34 --> Request method: POST
+ERROR - 2025-12-09 10:57:34 --> ============================================
+ERROR - 2025-12-09 10:57:51 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'fasccrm1', 3306, '', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\crm\app\Models\Crud_model.php(28): CodeIgniter\Database\BaseConnection->query('SET sql_mode = ...')
+#4 C:\xampp\htdocs\crm\app\Models\Settings_model.php(11): App\Models\Crud_model->__construct('settings')
+#5 C:\xampp\htdocs\crm\system\Config\Factories.php(236): App\Models\Settings_model->__construct(NULL)
+#6 C:\xampp\htdocs\crm\system\Config\Factories.php(170): CodeIgniter\Config\Factories::createInstance('models', 'App\\Models\\Sett...', Array)
+#7 C:\xampp\htdocs\crm\system\Common.php(804): CodeIgniter\Config\Factories::__callStatic('models', Array)
+#8 C:\xampp\htdocs\crm\app\Controllers\App_Controller.php(101): model('App\\Models\\Sett...')
+#9 C:\xampp\htdocs\crm\app\Controllers\Security_Controller.php(21): App\Controllers\App_Controller->__construct()
+#10 C:\xampp\htdocs\crm\app\Controllers\Messages.php(8): App\Controllers\Security_Controller->__construct()
+#11 C:\xampp\htdocs\crm\system\CodeIgniter.php(903): App\Controllers\Messages->__construct()
+#12 C:\xampp\htdocs\crm\system\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+#13 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#14 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#15 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#16 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#17 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\crm\app\Models\Crud_model.php(28): CodeIgniter\Database\BaseConnection->query('SET sql_mode = ...')
+#3 C:\xampp\htdocs\crm\app\Models\Settings_model.php(11): App\Models\Crud_model->__construct('settings')
+#4 C:\xampp\htdocs\crm\system\Config\Factories.php(236): App\Models\Settings_model->__construct(NULL)
+#5 C:\xampp\htdocs\crm\system\Config\Factories.php(170): CodeIgniter\Config\Factories::createInstance('models', 'App\\Models\\Sett...', Array)
+#6 C:\xampp\htdocs\crm\system\Common.php(804): CodeIgniter\Config\Factories::__callStatic('models', Array)
+#7 C:\xampp\htdocs\crm\app\Controllers\App_Controller.php(101): model('App\\Models\\Sett...')
+#8 C:\xampp\htdocs\crm\app\Controllers\Security_Controller.php(21): App\Controllers\App_Controller->__construct()
+#9 C:\xampp\htdocs\crm\app\Controllers\Messages.php(8): App\Controllers\Security_Controller->__construct()
+#10 C:\xampp\htdocs\crm\system\CodeIgniter.php(903): App\Controllers\Messages->__construct()
+#11 C:\xampp\htdocs\crm\system\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+#12 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#14 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#15 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#16 {main}
+CRITICAL - 2025-12-09 10:57:51 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: messages/count_notifications]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Models\Crud_model.php(28): CodeIgniter\Database\BaseConnection->query('SET sql_mode = \'\'')
+ 3 APPPATH\Models\Settings_model.php(11): App\Models\Crud_model->__construct('settings')
+ 4 SYSTEMPATH\Config\Factories.php(236): App\Models\Settings_model->__construct(null)
+ 5 SYSTEMPATH\Config\Factories.php(170): CodeIgniter\Config\Factories::createInstance('models', 'App\\Models\\Settings_model', [...])
+ 6 SYSTEMPATH\Common.php(804): CodeIgniter\Config\Factories::__callStatic('models', [...])
+ 7 APPPATH\Controllers\App_Controller.php(101): model('App\\Models\\Settings_model')
+ 8 APPPATH\Controllers\Security_Controller.php(21): App\Controllers\App_Controller->__construct()
+ 9 APPPATH\Controllers\Messages.php(8): App\Controllers\Security_Controller->__construct()
+10 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Messages->__construct()
+11 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-12-09 10:58:13 --> ============================================
+ERROR - 2025-12-09 10:58:14 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 10:58:14 --> POST data: Array
+(
+    [fasc_csrf_token] => 4c3253c7476490a83efd20774ddb6884
+    [message] => hi
+)
+
+ERROR - 2025-12-09 10:58:14 --> Request method: POST
+ERROR - 2025-12-09 10:58:14 --> ============================================
+ERROR - 2025-12-09 10:58:23 --> ============================================
+ERROR - 2025-12-09 10:58:23 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 10:58:23 --> POST data: Array
+(
+    [fasc_csrf_token] => 4c3253c7476490a83efd20774ddb6884
+    [message] => hello
+)
+
+ERROR - 2025-12-09 10:58:23 --> Request method: POST
+ERROR - 2025-12-09 10:58:23 --> ============================================
+ERROR - 2025-12-09 10:58:32 --> ============================================
+ERROR - 2025-12-09 10:58:32 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 10:58:32 --> POST data: Array
+(
+    [fasc_csrf_token] => 4c3253c7476490a83efd20774ddb6884
+    [message] => how can you help me
+)
+
+ERROR - 2025-12-09 10:58:32 --> Request method: POST
+ERROR - 2025-12-09 10:58:32 --> ============================================
+ERROR - 2025-12-09 10:58:50 --> ============================================
+ERROR - 2025-12-09 10:58:50 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 10:58:50 --> POST data: Array
+(
+    [fasc_csrf_token] => 4c3253c7476490a83efd20774ddb6884
+    [message] => how much invoiced for client easy padhai
+)
+
+ERROR - 2025-12-09 10:58:50 --> Request method: POST
+ERROR - 2025-12-09 10:58:50 --> ============================================
+ERROR - 2025-12-09 10:59:09 --> ============================================
+ERROR - 2025-12-09 10:59:09 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 10:59:09 --> POST data: Array
+(
+    [fasc_csrf_token] => 4c3253c7476490a83efd20774ddb6884
+    [message] => How many projects status hold
+)
+
+ERROR - 2025-12-09 10:59:09 --> Request method: POST
+ERROR - 2025-12-09 10:59:09 --> ============================================
+ERROR - 2025-12-09 10:59:32 --> ============================================
+ERROR - 2025-12-09 10:59:32 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 10:59:32 --> POST data: Array
+(
+    [fasc_csrf_token] => 4c3253c7476490a83efd20774ddb6884
+    [message] => How many projects are currently open?
+)
+
+ERROR - 2025-12-09 10:59:32 --> Request method: POST
+ERROR - 2025-12-09 10:59:32 --> ============================================
+ERROR - 2025-12-09 11:00:31 --> ============================================
+ERROR - 2025-12-09 11:00:31 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 11:00:31 --> POST data: Array
+(
+    [fasc_csrf_token] => 4c3253c7476490a83efd20774ddb6884
+    [message] => What is the total revenue generated from all projects this year?
+)
+
+ERROR - 2025-12-09 11:00:31 --> Request method: POST
+ERROR - 2025-12-09 11:00:31 --> ============================================
+ERROR - 2025-12-09 11:01:05 --> ============================================
+ERROR - 2025-12-09 11:01:05 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 11:01:05 --> POST data: Array
+(
+    [fasc_csrf_token] => 4c3253c7476490a83efd20774ddb6884
+    [message] => What is the sum of all invoice amounts this year?
+)
+
+ERROR - 2025-12-09 11:01:05 --> Request method: POST
+ERROR - 2025-12-09 11:01:05 --> ============================================
+ERROR - 2025-12-09 11:15:54 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'fasccrm1', 3306, '', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\crm\app\Models\Crud_model.php(28): CodeIgniter\Database\BaseConnection->query('SET sql_mode = ...')
+#4 C:\xampp\htdocs\crm\app\Models\Settings_model.php(11): App\Models\Crud_model->__construct('settings')
+#5 C:\xampp\htdocs\crm\system\Config\Factories.php(236): App\Models\Settings_model->__construct(NULL)
+#6 C:\xampp\htdocs\crm\system\Config\Factories.php(170): CodeIgniter\Config\Factories::createInstance('models', 'App\\Models\\Sett...', Array)
+#7 C:\xampp\htdocs\crm\system\Common.php(804): CodeIgniter\Config\Factories::__callStatic('models', Array)
+#8 C:\xampp\htdocs\crm\app\Controllers\App_Controller.php(101): model('App\\Models\\Sett...')
+#9 C:\xampp\htdocs\crm\app\Controllers\Security_Controller.php(21): App\Controllers\App_Controller->__construct()
+#10 C:\xampp\htdocs\crm\app\Controllers\Messages.php(8): App\Controllers\Security_Controller->__construct()
+#11 C:\xampp\htdocs\crm\system\CodeIgniter.php(903): App\Controllers\Messages->__construct()
+#12 C:\xampp\htdocs\crm\system\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+#13 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#14 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#15 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#16 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#17 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\crm\app\Models\Crud_model.php(28): CodeIgniter\Database\BaseConnection->query('SET sql_mode = ...')
+#3 C:\xampp\htdocs\crm\app\Models\Settings_model.php(11): App\Models\Crud_model->__construct('settings')
+#4 C:\xampp\htdocs\crm\system\Config\Factories.php(236): App\Models\Settings_model->__construct(NULL)
+#5 C:\xampp\htdocs\crm\system\Config\Factories.php(170): CodeIgniter\Config\Factories::createInstance('models', 'App\\Models\\Sett...', Array)
+#6 C:\xampp\htdocs\crm\system\Common.php(804): CodeIgniter\Config\Factories::__callStatic('models', Array)
+#7 C:\xampp\htdocs\crm\app\Controllers\App_Controller.php(101): model('App\\Models\\Sett...')
+#8 C:\xampp\htdocs\crm\app\Controllers\Security_Controller.php(21): App\Controllers\App_Controller->__construct()
+#9 C:\xampp\htdocs\crm\app\Controllers\Messages.php(8): App\Controllers\Security_Controller->__construct()
+#10 C:\xampp\htdocs\crm\system\CodeIgniter.php(903): App\Controllers\Messages->__construct()
+#11 C:\xampp\htdocs\crm\system\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+#12 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#14 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#15 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#16 {main}
+CRITICAL - 2025-12-09 11:15:54 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: messages/count_notifications]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Models\Crud_model.php(28): CodeIgniter\Database\BaseConnection->query('SET sql_mode = \'\'')
+ 3 APPPATH\Models\Settings_model.php(11): App\Models\Crud_model->__construct('settings')
+ 4 SYSTEMPATH\Config\Factories.php(236): App\Models\Settings_model->__construct(null)
+ 5 SYSTEMPATH\Config\Factories.php(170): CodeIgniter\Config\Factories::createInstance('models', 'App\\Models\\Settings_model', [...])
+ 6 SYSTEMPATH\Common.php(804): CodeIgniter\Config\Factories::__callStatic('models', [...])
+ 7 APPPATH\Controllers\App_Controller.php(101): model('App\\Models\\Settings_model')
+ 8 APPPATH\Controllers\Security_Controller.php(21): App\Controllers\App_Controller->__construct()
+ 9 APPPATH\Controllers\Messages.php(8): App\Controllers\Security_Controller->__construct()
+10 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Messages->__construct()
+11 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-12-09 11:23:06 --> ============================================
+ERROR - 2025-12-09 11:23:06 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 11:23:06 --> POST data: Array
+(
+    [fasc_csrf_token] => 4c3253c7476490a83efd20774ddb6884
+    [message] => hi
+)
+
+ERROR - 2025-12-09 11:23:06 --> Request method: POST
+ERROR - 2025-12-09 11:23:06 --> ============================================
+ERROR - 2025-12-09 11:23:40 --> ============================================
+ERROR - 2025-12-09 11:23:40 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 11:23:40 --> POST data: Array
+(
+    [fasc_csrf_token] => 4c3253c7476490a83efd20774ddb6884
+    [message] => hello
+)
+
+ERROR - 2025-12-09 11:23:40 --> Request method: POST
+ERROR - 2025-12-09 11:23:40 --> ============================================
+ERROR - 2025-12-09 11:23:53 --> ============================================
+ERROR - 2025-12-09 11:23:53 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 11:23:53 --> POST data: Array
+(
+    [fasc_csrf_token] => 4c3253c7476490a83efd20774ddb6884
+    [message] => how can you help me
+)
+
+ERROR - 2025-12-09 11:23:53 --> Request method: POST
+ERROR - 2025-12-09 11:23:53 --> ============================================
+ERROR - 2025-12-09 11:24:06 --> ============================================
+ERROR - 2025-12-09 11:24:06 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 11:24:06 --> POST data: Array
+(
+    [fasc_csrf_token] => 4c3253c7476490a83efd20774ddb6884
+    [message] => how much invoiced for client easy padhai
+)
+
+ERROR - 2025-12-09 11:24:06 --> Request method: POST
+ERROR - 2025-12-09 11:24:06 --> ============================================
+ERROR - 2025-12-09 11:24:20 --> ============================================
+ERROR - 2025-12-09 11:24:20 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 11:24:20 --> POST data: Array
+(
+    [fasc_csrf_token] => 4c3253c7476490a83efd20774ddb6884
+    [message] => How many projects status hold
+)
+
+ERROR - 2025-12-09 11:24:20 --> Request method: POST
+ERROR - 2025-12-09 11:24:20 --> ============================================
+ERROR - 2025-12-09 11:24:36 --> ============================================
+ERROR - 2025-12-09 11:24:36 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 11:24:36 --> POST data: Array
+(
+    [fasc_csrf_token] => 4c3253c7476490a83efd20774ddb6884
+    [message] => How many projects are currently open?
+)
+
+ERROR - 2025-12-09 11:24:36 --> Request method: POST
+ERROR - 2025-12-09 11:24:36 --> ============================================
+ERROR - 2025-12-09 11:24:48 --> ============================================
+ERROR - 2025-12-09 11:24:48 --> Chatbot process_message CALLED
+ERROR - 2025-12-09 11:24:48 --> POST data: Array
+(
+    [fasc_csrf_token] => 4c3253c7476490a83efd20774ddb6884
+    [message] => What is the total revenue generated from all projects this year?
+)
+
+ERROR - 2025-12-09 11:24:48 --> Request method: POST
+ERROR - 2025-12-09 11:24:48 --> ============================================

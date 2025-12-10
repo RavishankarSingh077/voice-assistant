@@ -1,0 +1,436 @@
+ERROR - 2025-11-27 08:09:45 --> ============================================
+ERROR - 2025-11-27 08:09:45 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 08:09:45 --> POST data: Array
+(
+    [fasc_csrf_token] => ebd26f5eadc2ffcb84557b3e0a7440f0
+    [message] => How many project we have for "Easy Padhai"?
+)
+
+ERROR - 2025-11-27 08:09:45 --> Request method: POST
+ERROR - 2025-11-27 08:09:45 --> ============================================
+ERROR - 2025-11-27 08:09:45 --> SQL validation failed: Dangerous keyword detected: DELETE
+ERROR - 2025-11-27 08:09:45 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_projects p INNER JOIN rise_clients c ON p.client_id = c.id WHERE p.deleted = 0 AND c.deleted = 0 AND c.is_lead = 0 AND LOWER(c.company_name) LIKE '%Easy Padhai%'
+ERROR - 2025-11-27 08:09:57 --> ============================================
+ERROR - 2025-11-27 08:09:57 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 08:09:57 --> POST data: Array
+(
+    [fasc_csrf_token] => ebd26f5eadc2ffcb84557b3e0a7440f0
+    [message] => How many projects status "hold"?
+)
+
+ERROR - 2025-11-27 08:09:57 --> Request method: POST
+ERROR - 2025-11-27 08:09:57 --> ============================================
+ERROR - 2025-11-27 08:09:57 --> SQL validation failed: Dangerous keyword detected: DELETE
+ERROR - 2025-11-27 08:09:57 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_clients WHERE deleted = 0 AND is_lead = 0
+ERROR - 2025-11-27 08:10:08 --> ============================================
+ERROR - 2025-11-27 08:10:08 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 08:10:08 --> POST data: Array
+(
+    [fasc_csrf_token] => ebd26f5eadc2ffcb84557b3e0a7440f0
+    [message] => How many invoices we have for "Fasc Ai Ventures Pvt. Ltd. "?
+)
+
+ERROR - 2025-11-27 08:10:08 --> Request method: POST
+ERROR - 2025-11-27 08:10:08 --> ============================================
+ERROR - 2025-11-27 08:10:08 --> SQL validation failed: Dangerous keyword detected: DELETE
+ERROR - 2025-11-27 08:10:08 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_projects p INNER JOIN rise_clients c ON p.client_id = c.id WHERE p.deleted = 0 AND c.deleted = 0 AND c.is_lead = 0 AND LOWER(c.company_name) LIKE '%Fasc Ai Ventures Pvt. Ltd.%'
+ERROR - 2025-11-27 08:10:22 --> ============================================
+ERROR - 2025-11-27 08:10:22 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 08:10:22 --> POST data: Array
+(
+    [fasc_csrf_token] => ebd26f5eadc2ffcb84557b3e0a7440f0
+    [message] => Total of invoices amount of "Easy Padhai"?
+)
+
+ERROR - 2025-11-27 08:10:22 --> Request method: POST
+ERROR - 2025-11-27 08:10:22 --> ============================================
+ERROR - 2025-11-27 08:10:22 --> SQL validation failed: Dangerous keyword detected: DELETE
+ERROR - 2025-11-27 08:10:22 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_projects p INNER JOIN rise_clients c ON p.client_id = c.id WHERE p.deleted = 0 AND c.deleted = 0 AND c.is_lead = 0 AND LOWER(c.company_name) LIKE '%Easy Padhai%'
+ERROR - 2025-11-27 08:10:22 --> mysqli_sql_exception: Unknown column 'rise_invoices.invoice_value' in 'field list' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT SUM(rise...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(rise...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(rise...')
+#3 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(3419): CodeIgniter\Database\BaseConnection->query('SELECT SUM(rise...')
+#4 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(2630): App\Controllers\Chatbot->get_invoice_total('all')
+#5 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(425): App\Controllers\Chatbot->parse_and_respond('Total of invoic...')
+#6 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-11-27 08:10:22 --> Error getting invoice total: Database query failed
+ERROR - 2025-11-27 08:10:58 --> ============================================
+ERROR - 2025-11-27 08:10:58 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 08:10:58 --> POST data: Array
+(
+    [fasc_csrf_token] => ebd26f5eadc2ffcb84557b3e0a7440f0
+    [message] => Total of invoices amount of Easy Padhai
+)
+
+ERROR - 2025-11-27 08:10:58 --> Request method: POST
+ERROR - 2025-11-27 08:10:58 --> ============================================
+ERROR - 2025-11-27 08:10:58 --> SQL validation failed: Dangerous keyword detected: DELETE
+ERROR - 2025-11-27 08:10:58 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_projects p INNER JOIN rise_clients c ON p.client_id = c.id WHERE p.deleted = 0 AND c.deleted = 0 AND c.is_lead = 0 AND LOWER(c.company_name) LIKE '%of Easy%'
+ERROR - 2025-11-27 08:10:58 --> mysqli_sql_exception: Unknown column 'rise_invoices.invoice_value' in 'field list' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT SUM(rise...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(rise...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(rise...')
+#3 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(3419): CodeIgniter\Database\BaseConnection->query('SELECT SUM(rise...')
+#4 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(2630): App\Controllers\Chatbot->get_invoice_total('all')
+#5 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(425): App\Controllers\Chatbot->parse_and_respond('Total of invoic...')
+#6 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-11-27 08:10:58 --> Error getting invoice total: Database query failed
+ERROR - 2025-11-27 08:11:20 --> ============================================
+ERROR - 2025-11-27 08:11:20 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 08:11:20 --> POST data: Array
+(
+    [fasc_csrf_token] => ebd26f5eadc2ffcb84557b3e0a7440f0
+    [message] => Total of invoices amount of Easy Padhai
+)
+
+ERROR - 2025-11-27 08:11:20 --> Request method: POST
+ERROR - 2025-11-27 08:11:20 --> ============================================
+ERROR - 2025-11-27 08:11:20 --> SQL validation failed: Dangerous keyword detected: DELETE
+ERROR - 2025-11-27 08:11:20 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_projects p INNER JOIN rise_clients c ON p.client_id = c.id WHERE p.deleted = 0 AND c.deleted = 0 AND c.is_lead = 0 AND LOWER(c.company_name) LIKE '%of Easy Padhai%'
+ERROR - 2025-11-27 08:11:20 --> mysqli_sql_exception: Unknown column 'rise_invoices.invoice_value' in 'field list' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT SUM(rise...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(rise...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(rise...')
+#3 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(3419): CodeIgniter\Database\BaseConnection->query('SELECT SUM(rise...')
+#4 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(2630): App\Controllers\Chatbot->get_invoice_total('all')
+#5 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(425): App\Controllers\Chatbot->parse_and_respond('Total of invoic...')
+#6 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-11-27 08:11:20 --> Error getting invoice total: Database query failed
+ERROR - 2025-11-27 08:11:41 --> ============================================
+ERROR - 2025-11-27 08:11:41 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 08:11:41 --> POST data: Array
+(
+    [fasc_csrf_token] => ebd26f5eadc2ffcb84557b3e0a7440f0
+    [message] => total number of my open tasks
+)
+
+ERROR - 2025-11-27 08:11:41 --> Request method: POST
+ERROR - 2025-11-27 08:11:41 --> ============================================
+ERROR - 2025-11-27 08:11:41 --> SQL validation failed: Dangerous keyword detected: DELETE
+ERROR - 2025-11-27 08:11:41 --> Invalid SQL query rejected: SELECT id, title FROM rise_tasks WHERE deleted = 0 ORDER BY title ASC LIMIT 100
+ERROR - 2025-11-27 08:11:59 --> ============================================
+ERROR - 2025-11-27 08:11:59 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 08:11:59 --> POST data: Array
+(
+    [fasc_csrf_token] => ebd26f5eadc2ffcb84557b3e0a7440f0
+    [message] => Total of invoices amount of "Easy Padhai"?
+)
+
+ERROR - 2025-11-27 08:11:59 --> Request method: POST
+ERROR - 2025-11-27 08:11:59 --> ============================================
+ERROR - 2025-11-27 08:11:59 --> SQL validation failed: Dangerous keyword detected: DELETE
+ERROR - 2025-11-27 08:11:59 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_projects p INNER JOIN rise_clients c ON p.client_id = c.id WHERE p.deleted = 0 AND c.deleted = 0 AND c.is_lead = 0 AND LOWER(c.company_name) LIKE '%Easy Padhai%'
+ERROR - 2025-11-27 08:11:59 --> mysqli_sql_exception: Unknown column 'rise_invoices.invoice_value' in 'field list' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT SUM(rise...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(rise...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(rise...')
+#3 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(3419): CodeIgniter\Database\BaseConnection->query('SELECT SUM(rise...')
+#4 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(2630): App\Controllers\Chatbot->get_invoice_total('all')
+#5 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(425): App\Controllers\Chatbot->parse_and_respond('Total of invoic...')
+#6 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-11-27 08:11:59 --> Error getting invoice total: Database query failed
+ERROR - 2025-11-27 08:20:53 --> ============================================
+ERROR - 2025-11-27 08:20:53 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 08:20:53 --> POST data: Array
+(
+    [fasc_csrf_token] => ebd26f5eadc2ffcb84557b3e0a7440f0
+    [message] => Total of invoices amount of "Easy Padhai"?
+)
+
+ERROR - 2025-11-27 08:20:53 --> Request method: POST
+ERROR - 2025-11-27 08:20:53 --> ============================================
+ERROR - 2025-11-27 08:20:53 --> SQL validation failed: Unauthorized table: rise_projects
+ERROR - 2025-11-27 08:20:53 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_projects p INNER JOIN rise_clients c ON p.client_id = c.id WHERE p.deleted = 0 AND c.deleted = 0 AND c.is_lead = 0 AND LOWER(c.company_name) LIKE '%Easy Padhai%'
+ERROR - 2025-11-27 08:21:28 --> ============================================
+ERROR - 2025-11-27 08:21:28 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 08:21:28 --> POST data: Array
+(
+    [fasc_csrf_token] => ebd26f5eadc2ffcb84557b3e0a7440f0
+    [message] => How many project we have for "Easy Padhai"?
+)
+
+ERROR - 2025-11-27 08:21:28 --> Request method: POST
+ERROR - 2025-11-27 08:21:28 --> ============================================
+ERROR - 2025-11-27 08:21:28 --> SQL validation failed: Unauthorized table: rise_projects
+ERROR - 2025-11-27 08:21:28 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_projects p INNER JOIN rise_clients c ON p.client_id = c.id WHERE p.deleted = 0 AND c.deleted = 0 AND c.is_lead = 0 AND LOWER(c.company_name) LIKE '%Easy Padhai%'
+ERROR - 2025-11-27 08:21:39 --> ============================================
+ERROR - 2025-11-27 08:21:39 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 08:21:39 --> POST data: Array
+(
+    [fasc_csrf_token] => ebd26f5eadc2ffcb84557b3e0a7440f0
+    [message] => How many projects status "hold"?
+)
+
+ERROR - 2025-11-27 08:21:39 --> Request method: POST
+ERROR - 2025-11-27 08:21:39 --> ============================================
+ERROR - 2025-11-27 08:21:39 --> SQL validation failed: Unauthorized table: rise_clients
+ERROR - 2025-11-27 08:21:39 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_clients WHERE deleted = 0 AND is_lead = 0
+ERROR - 2025-11-27 08:21:52 --> ============================================
+ERROR - 2025-11-27 08:21:52 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 08:21:52 --> POST data: Array
+(
+    [fasc_csrf_token] => ebd26f5eadc2ffcb84557b3e0a7440f0
+    [message] => How many invoices we have for "Fasc Ai Ventures Pvt. Ltd. "?
+)
+
+ERROR - 2025-11-27 08:21:52 --> Request method: POST
+ERROR - 2025-11-27 08:21:52 --> ============================================
+ERROR - 2025-11-27 08:21:52 --> SQL validation failed: Unauthorized table: rise_projects
+ERROR - 2025-11-27 08:21:52 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_projects p INNER JOIN rise_clients c ON p.client_id = c.id WHERE p.deleted = 0 AND c.deleted = 0 AND c.is_lead = 0 AND LOWER(c.company_name) LIKE '%Fasc Ai Ventures Pvt. Ltd.%'
+ERROR - 2025-11-27 08:22:05 --> ============================================
+ERROR - 2025-11-27 08:22:05 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 08:22:05 --> POST data: Array
+(
+    [fasc_csrf_token] => ebd26f5eadc2ffcb84557b3e0a7440f0
+    [message] => Total of invoices amount of "Easy Padhai"?
+)
+
+ERROR - 2025-11-27 08:22:05 --> Request method: POST
+ERROR - 2025-11-27 08:22:05 --> ============================================
+ERROR - 2025-11-27 08:22:05 --> SQL validation failed: Unauthorized table: rise_projects
+ERROR - 2025-11-27 08:22:05 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_projects p INNER JOIN rise_clients c ON p.client_id = c.id WHERE p.deleted = 0 AND c.deleted = 0 AND c.is_lead = 0 AND LOWER(c.company_name) LIKE '%Easy Padhai%'
+ERROR - 2025-11-27 08:28:15 --> ============================================
+ERROR - 2025-11-27 08:28:15 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 08:28:15 --> POST data: Array
+(
+    [fasc_csrf_token] => ebd26f5eadc2ffcb84557b3e0a7440f0
+    [message] => Total of invoices amount of Easy Padhai
+)
+
+ERROR - 2025-11-27 08:28:15 --> Request method: POST
+ERROR - 2025-11-27 08:28:15 --> ============================================
+ERROR - 2025-11-27 08:28:15 --> SQL validation failed: Unauthorized table: rise_projects
+ERROR - 2025-11-27 08:28:15 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_projects p INNER JOIN rise_clients c ON p.client_id = c.id WHERE p.deleted = 0 AND c.deleted = 0 AND c.is_lead = 0 AND LOWER(c.company_name) LIKE '%of Easy Padhai%'
+ERROR - 2025-11-27 08:28:34 --> ============================================
+ERROR - 2025-11-27 08:28:34 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 08:28:34 --> POST data: Array
+(
+    [fasc_csrf_token] => ebd26f5eadc2ffcb84557b3e0a7440f0
+    [message] => How many project we have for "Easy Padhai"?
+)
+
+ERROR - 2025-11-27 08:28:34 --> Request method: POST
+ERROR - 2025-11-27 08:28:34 --> ============================================
+ERROR - 2025-11-27 08:28:34 --> SQL validation failed: Unauthorized table: rise_projects
+ERROR - 2025-11-27 08:28:34 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_projects p INNER JOIN rise_clients c ON p.client_id = c.id WHERE p.deleted = 0 AND c.deleted = 0 AND c.is_lead = 0 AND LOWER(c.company_name) LIKE '%Easy Padhai%'
+ERROR - 2025-11-27 08:28:45 --> ============================================
+ERROR - 2025-11-27 08:28:45 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 08:28:45 --> POST data: Array
+(
+    [fasc_csrf_token] => ebd26f5eadc2ffcb84557b3e0a7440f0
+    [message] => How many projects status "hold"?
+)
+
+ERROR - 2025-11-27 08:28:45 --> Request method: POST
+ERROR - 2025-11-27 08:28:45 --> ============================================
+ERROR - 2025-11-27 08:28:45 --> SQL validation failed: Unauthorized table: rise_clients
+ERROR - 2025-11-27 08:28:45 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_clients WHERE deleted = 0 AND is_lead = 0
+ERROR - 2025-11-27 08:28:59 --> ============================================
+ERROR - 2025-11-27 08:28:59 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 08:28:59 --> POST data: Array
+(
+    [fasc_csrf_token] => ebd26f5eadc2ffcb84557b3e0a7440f0
+    [message] => How many projects status "hold"?
+)
+
+ERROR - 2025-11-27 08:28:59 --> Request method: POST
+ERROR - 2025-11-27 08:28:59 --> ============================================
+ERROR - 2025-11-27 08:28:59 --> SQL validation failed: Unauthorized table: rise_clients
+ERROR - 2025-11-27 08:28:59 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_clients WHERE deleted = 0 AND is_lead = 0
+ERROR - 2025-11-27 08:29:10 --> ============================================
+ERROR - 2025-11-27 08:29:10 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 08:29:10 --> POST data: Array
+(
+    [fasc_csrf_token] => ebd26f5eadc2ffcb84557b3e0a7440f0
+    [message] => Total of invoices amount of "Easy Padhai"?
+)
+
+ERROR - 2025-11-27 08:29:10 --> Request method: POST
+ERROR - 2025-11-27 08:29:10 --> ============================================
+ERROR - 2025-11-27 08:29:10 --> SQL validation failed: Unauthorized table: rise_projects
+ERROR - 2025-11-27 08:29:10 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_projects p INNER JOIN rise_clients c ON p.client_id = c.id WHERE p.deleted = 0 AND c.deleted = 0 AND c.is_lead = 0 AND LOWER(c.company_name) LIKE '%Easy Padhai%'
+ERROR - 2025-11-27 08:38:31 --> ============================================
+ERROR - 2025-11-27 08:38:31 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 08:38:31 --> POST data: Array
+(
+    [fasc_csrf_token] => ebd26f5eadc2ffcb84557b3e0a7440f0
+    [message] => Total of invoices amount of Easy Padhai
+)
+
+ERROR - 2025-11-27 08:38:31 --> Request method: POST
+ERROR - 2025-11-27 08:38:31 --> ============================================
+ERROR - 2025-11-27 08:38:31 --> SQL validation failed: Unauthorized table: rise_projects
+ERROR - 2025-11-27 08:38:31 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_projects p INNER JOIN rise_clients c ON p.client_id = c.id WHERE p.deleted = 0 AND c.deleted = 0 AND c.is_lead = 0 AND LOWER(c.company_name) LIKE '%of Easy Padhai%'
+ERROR - 2025-11-27 08:39:04 --> ============================================
+ERROR - 2025-11-27 08:39:04 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 08:39:04 --> POST data: Array
+(
+    [fasc_csrf_token] => ebd26f5eadc2ffcb84557b3e0a7440f0
+    [message] => Total of invoices amount of Easy Padhai
+)
+
+ERROR - 2025-11-27 08:39:04 --> Request method: POST
+ERROR - 2025-11-27 08:39:04 --> ============================================
+ERROR - 2025-11-27 08:39:04 --> SQL validation failed: Unauthorized table: rise_projects
+ERROR - 2025-11-27 08:39:04 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_projects p INNER JOIN rise_clients c ON p.client_id = c.id WHERE p.deleted = 0 AND c.deleted = 0 AND c.is_lead = 0 AND LOWER(c.company_name) LIKE '%of Easy Padhai%'
+ERROR - 2025-11-27 08:39:23 --> ============================================
+ERROR - 2025-11-27 08:39:23 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 08:39:23 --> POST data: Array
+(
+    [fasc_csrf_token] => ebd26f5eadc2ffcb84557b3e0a7440f0
+    [message] => Total of invoices amount of "Easy Padhai"?
+)
+
+ERROR - 2025-11-27 08:39:23 --> Request method: POST
+ERROR - 2025-11-27 08:39:23 --> ============================================
+ERROR - 2025-11-27 08:39:23 --> SQL validation failed: Unauthorized table: rise_projects
+ERROR - 2025-11-27 08:39:23 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_projects p INNER JOIN rise_clients c ON p.client_id = c.id WHERE p.deleted = 0 AND c.deleted = 0 AND c.is_lead = 0 AND LOWER(c.company_name) LIKE '%Easy Padhai%'
+ERROR - 2025-11-27 08:45:56 --> ============================================
+ERROR - 2025-11-27 08:45:56 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 08:45:56 --> POST data: Array
+(
+    [fasc_csrf_token] => ebd26f5eadc2ffcb84557b3e0a7440f0
+    [message] => How many project we have for "Easy Padhai"?
+)
+
+ERROR - 2025-11-27 08:45:56 --> Request method: POST
+ERROR - 2025-11-27 08:45:56 --> ============================================
+ERROR - 2025-11-27 08:45:56 --> SQL validation failed: Unauthorized table: rise_projects
+ERROR - 2025-11-27 08:45:56 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_projects p INNER JOIN rise_clients c ON p.client_id = c.id WHERE p.deleted = 0 AND c.deleted = 0 AND c.is_lead = 0 AND LOWER(c.company_name) LIKE '%Easy Padhai%'
+ERROR - 2025-11-27 08:46:05 --> ============================================
+ERROR - 2025-11-27 08:46:05 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 08:46:05 --> POST data: Array
+(
+    [fasc_csrf_token] => ebd26f5eadc2ffcb84557b3e0a7440f0
+    [message] => How many projects status "hold"?
+)
+
+ERROR - 2025-11-27 08:46:05 --> Request method: POST
+ERROR - 2025-11-27 08:46:05 --> ============================================
+ERROR - 2025-11-27 08:46:05 --> SQL validation failed: Unauthorized table: rise_clients
+ERROR - 2025-11-27 08:46:05 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_clients WHERE deleted = 0 AND is_lead = 0
+ERROR - 2025-11-27 08:46:15 --> ============================================
+ERROR - 2025-11-27 08:46:15 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 08:46:15 --> POST data: Array
+(
+    [fasc_csrf_token] => ebd26f5eadc2ffcb84557b3e0a7440f0
+    [message] => How many invoices we have for "Fasc Ai Ventures Pvt. Ltd. "?
+)
+
+ERROR - 2025-11-27 08:46:15 --> Request method: POST
+ERROR - 2025-11-27 08:46:15 --> ============================================
+ERROR - 2025-11-27 08:46:15 --> SQL validation failed: Unauthorized table: rise_projects
+ERROR - 2025-11-27 08:46:15 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_projects p INNER JOIN rise_clients c ON p.client_id = c.id WHERE p.deleted = 0 AND c.deleted = 0 AND c.is_lead = 0 AND LOWER(c.company_name) LIKE '%Fasc Ai Ventures Pvt. Ltd.%'
+ERROR - 2025-11-27 08:46:30 --> ============================================
+ERROR - 2025-11-27 08:46:30 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 08:46:30 --> POST data: Array
+(
+    [fasc_csrf_token] => ebd26f5eadc2ffcb84557b3e0a7440f0
+    [message] => Total of invoices amount of "Easy Padhai"?
+)
+
+ERROR - 2025-11-27 08:46:30 --> Request method: POST
+ERROR - 2025-11-27 08:46:30 --> ============================================
+ERROR - 2025-11-27 08:46:30 --> SQL validation failed: Unauthorized table: rise_projects
+ERROR - 2025-11-27 08:46:30 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_projects p INNER JOIN rise_clients c ON p.client_id = c.id WHERE p.deleted = 0 AND c.deleted = 0 AND c.is_lead = 0 AND LOWER(c.company_name) LIKE '%Easy Padhai%'
+ERROR - 2025-11-27 10:32:56 --> ============================================
+ERROR - 2025-11-27 10:32:56 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 10:32:56 --> POST data: Array
+(
+    [fasc_csrf_token] => 2b0656714445f8b71a9c6936f3deed79
+    [message] => How many project we have for "Easy Padhai"?
+)
+
+ERROR - 2025-11-27 10:32:56 --> Request method: POST
+ERROR - 2025-11-27 10:32:56 --> ============================================
+ERROR - 2025-11-27 10:32:56 --> SQL validation failed: Unauthorized table: rise_projects
+ERROR - 2025-11-27 10:32:56 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_projects p INNER JOIN rise_clients c ON p.client_id = c.id WHERE p.deleted = 0 AND c.deleted = 0 AND c.is_lead = 0 AND LOWER(c.company_name) LIKE '%Easy Padhai%'
+ERROR - 2025-11-27 10:33:09 --> ============================================
+ERROR - 2025-11-27 10:33:09 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 10:33:09 --> POST data: Array
+(
+    [fasc_csrf_token] => 2b0656714445f8b71a9c6936f3deed79
+    [message] => How many projects status "hold"?
+)
+
+ERROR - 2025-11-27 10:33:09 --> Request method: POST
+ERROR - 2025-11-27 10:33:09 --> ============================================
+ERROR - 2025-11-27 10:33:09 --> SQL validation failed: Unauthorized table: rise_clients
+ERROR - 2025-11-27 10:33:09 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_clients WHERE deleted = 0 AND is_lead = 0
+ERROR - 2025-11-27 10:33:21 --> ============================================
+ERROR - 2025-11-27 10:33:21 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 10:33:21 --> POST data: Array
+(
+    [fasc_csrf_token] => 2b0656714445f8b71a9c6936f3deed79
+    [message] => How many invoices we have for "Fasc Ai Ventures Pvt. Ltd. "?
+)
+
+ERROR - 2025-11-27 10:33:21 --> Request method: POST
+ERROR - 2025-11-27 10:33:21 --> ============================================
+ERROR - 2025-11-27 10:33:21 --> SQL validation failed: Unauthorized table: rise_projects
+ERROR - 2025-11-27 10:33:21 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_projects p INNER JOIN rise_clients c ON p.client_id = c.id WHERE p.deleted = 0 AND c.deleted = 0 AND c.is_lead = 0 AND LOWER(c.company_name) LIKE '%Fasc Ai Ventures Pvt. Ltd.%'
+ERROR - 2025-11-27 10:33:32 --> ============================================
+ERROR - 2025-11-27 10:33:32 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 10:33:32 --> POST data: Array
+(
+    [fasc_csrf_token] => 2b0656714445f8b71a9c6936f3deed79
+    [message] => Total of invoices amount of "Easy Padhai"?
+)
+
+ERROR - 2025-11-27 10:33:32 --> Request method: POST
+ERROR - 2025-11-27 10:33:32 --> ============================================
+ERROR - 2025-11-27 10:33:32 --> SQL validation failed: Unauthorized table: rise_projects
+ERROR - 2025-11-27 10:33:32 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_projects p INNER JOIN rise_clients c ON p.client_id = c.id WHERE p.deleted = 0 AND c.deleted = 0 AND c.is_lead = 0 AND LOWER(c.company_name) LIKE '%Easy Padhai%'
+ERROR - 2025-11-27 10:34:08 --> ============================================
+ERROR - 2025-11-27 10:34:08 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 10:34:08 --> POST data: Array
+(
+    [fasc_csrf_token] => 2b0656714445f8b71a9c6936f3deed79
+    [message] => Total of invoices amount of fascai ventures private limited
+)
+
+ERROR - 2025-11-27 10:34:08 --> Request method: POST
+ERROR - 2025-11-27 10:34:08 --> ============================================
+ERROR - 2025-11-27 10:34:08 --> SQL validation failed: Unauthorized table: rise_projects
+ERROR - 2025-11-27 10:34:08 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_projects p INNER JOIN rise_clients c ON p.client_id = c.id WHERE p.deleted = 0 AND c.deleted = 0 AND c.is_lead = 0 AND LOWER(c.company_name) LIKE '%of fascai ventures private limited%'
+ERROR - 2025-11-27 10:35:02 --> ============================================
+ERROR - 2025-11-27 10:35:02 --> Chatbot process_message CALLED
+ERROR - 2025-11-27 10:35:02 --> POST data: Array
+(
+    [fasc_csrf_token] => 2b0656714445f8b71a9c6936f3deed79
+    [message] => Total of invoices amount of  "Fasc Ai Ventures Pvt. Ltd. "?
+)
+
+ERROR - 2025-11-27 10:35:02 --> Request method: POST
+ERROR - 2025-11-27 10:35:02 --> ============================================
+ERROR - 2025-11-27 10:35:02 --> SQL validation failed: Unauthorized table: rise_projects
+ERROR - 2025-11-27 10:35:02 --> Invalid SQL query rejected: SELECT COUNT(*) as total FROM rise_projects p INNER JOIN rise_clients c ON p.client_id = c.id WHERE p.deleted = 0 AND c.deleted = 0 AND c.is_lead = 0 AND LOWER(c.company_name) LIKE '%Fasc Ai Ventures Pvt. Ltd.%'

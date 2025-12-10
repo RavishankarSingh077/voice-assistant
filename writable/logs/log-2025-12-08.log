@@ -1,0 +1,437 @@
+ERROR - 2025-12-08 10:59:51 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'fasccrm1', 3306, '', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\crm\app\Models\Crud_model.php(28): CodeIgniter\Database\BaseConnection->query('SET sql_mode = ...')
+#4 C:\xampp\htdocs\crm\app\Models\Settings_model.php(11): App\Models\Crud_model->__construct('settings')
+#5 C:\xampp\htdocs\crm\system\Config\Factories.php(236): App\Models\Settings_model->__construct(NULL)
+#6 C:\xampp\htdocs\crm\system\Config\Factories.php(170): CodeIgniter\Config\Factories::createInstance('models', 'App\\Models\\Sett...', Array)
+#7 C:\xampp\htdocs\crm\system\Common.php(804): CodeIgniter\Config\Factories::__callStatic('models', Array)
+#8 C:\xampp\htdocs\crm\app\Controllers\App_Controller.php(101): model('App\\Models\\Sett...')
+#9 C:\xampp\htdocs\crm\app\Controllers\Security_Controller.php(21): App\Controllers\App_Controller->__construct()
+#10 C:\xampp\htdocs\crm\app\Controllers\Messages.php(8): App\Controllers\Security_Controller->__construct()
+#11 C:\xampp\htdocs\crm\system\CodeIgniter.php(903): App\Controllers\Messages->__construct()
+#12 C:\xampp\htdocs\crm\system\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+#13 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#14 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#15 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#16 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#17 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\crm\app\Models\Crud_model.php(28): CodeIgniter\Database\BaseConnection->query('SET sql_mode = ...')
+#3 C:\xampp\htdocs\crm\app\Models\Settings_model.php(11): App\Models\Crud_model->__construct('settings')
+#4 C:\xampp\htdocs\crm\system\Config\Factories.php(236): App\Models\Settings_model->__construct(NULL)
+#5 C:\xampp\htdocs\crm\system\Config\Factories.php(170): CodeIgniter\Config\Factories::createInstance('models', 'App\\Models\\Sett...', Array)
+#6 C:\xampp\htdocs\crm\system\Common.php(804): CodeIgniter\Config\Factories::__callStatic('models', Array)
+#7 C:\xampp\htdocs\crm\app\Controllers\App_Controller.php(101): model('App\\Models\\Sett...')
+#8 C:\xampp\htdocs\crm\app\Controllers\Security_Controller.php(21): App\Controllers\App_Controller->__construct()
+#9 C:\xampp\htdocs\crm\app\Controllers\Messages.php(8): App\Controllers\Security_Controller->__construct()
+#10 C:\xampp\htdocs\crm\system\CodeIgniter.php(903): App\Controllers\Messages->__construct()
+#11 C:\xampp\htdocs\crm\system\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+#12 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#14 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#15 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#16 {main}
+CRITICAL - 2025-12-08 10:59:51 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: messages/count_notifications]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Models\Crud_model.php(28): CodeIgniter\Database\BaseConnection->query('SET sql_mode = \'\'')
+ 3 APPPATH\Models\Settings_model.php(11): App\Models\Crud_model->__construct('settings')
+ 4 SYSTEMPATH\Config\Factories.php(236): App\Models\Settings_model->__construct(null)
+ 5 SYSTEMPATH\Config\Factories.php(170): CodeIgniter\Config\Factories::createInstance('models', 'App\\Models\\Settings_model', [...])
+ 6 SYSTEMPATH\Common.php(804): CodeIgniter\Config\Factories::__callStatic('models', [...])
+ 7 APPPATH\Controllers\App_Controller.php(101): model('App\\Models\\Settings_model')
+ 8 APPPATH\Controllers\Security_Controller.php(21): App\Controllers\App_Controller->__construct()
+ 9 APPPATH\Controllers\Messages.php(8): App\Controllers\Security_Controller->__construct()
+10 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Messages->__construct()
+11 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-12-08 11:00:32 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'fasccrm1', 3306, '', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\crm\app\Models\Crud_model.php(28): CodeIgniter\Database\BaseConnection->query('SET sql_mode = ...')
+#4 C:\xampp\htdocs\crm\app\Models\Settings_model.php(11): App\Models\Crud_model->__construct('settings')
+#5 C:\xampp\htdocs\crm\system\Config\Factories.php(236): App\Models\Settings_model->__construct(NULL)
+#6 C:\xampp\htdocs\crm\system\Config\Factories.php(170): CodeIgniter\Config\Factories::createInstance('models', 'App\\Models\\Sett...', Array)
+#7 C:\xampp\htdocs\crm\system\Common.php(804): CodeIgniter\Config\Factories::__callStatic('models', Array)
+#8 C:\xampp\htdocs\crm\app\Controllers\App_Controller.php(101): model('App\\Models\\Sett...')
+#9 C:\xampp\htdocs\crm\app\Controllers\Security_Controller.php(21): App\Controllers\App_Controller->__construct()
+#10 C:\xampp\htdocs\crm\app\Controllers\Tasks.php(30): App\Controllers\Security_Controller->__construct()
+#11 C:\xampp\htdocs\crm\system\CodeIgniter.php(903): App\Controllers\Tasks->__construct()
+#12 C:\xampp\htdocs\crm\system\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+#13 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#14 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#15 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#16 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#17 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\crm\app\Models\Crud_model.php(28): CodeIgniter\Database\BaseConnection->query('SET sql_mode = ...')
+#3 C:\xampp\htdocs\crm\app\Models\Settings_model.php(11): App\Models\Crud_model->__construct('settings')
+#4 C:\xampp\htdocs\crm\system\Config\Factories.php(236): App\Models\Settings_model->__construct(NULL)
+#5 C:\xampp\htdocs\crm\system\Config\Factories.php(170): CodeIgniter\Config\Factories::createInstance('models', 'App\\Models\\Sett...', Array)
+#6 C:\xampp\htdocs\crm\system\Common.php(804): CodeIgniter\Config\Factories::__callStatic('models', Array)
+#7 C:\xampp\htdocs\crm\app\Controllers\App_Controller.php(101): model('App\\Models\\Sett...')
+#8 C:\xampp\htdocs\crm\app\Controllers\Security_Controller.php(21): App\Controllers\App_Controller->__construct()
+#9 C:\xampp\htdocs\crm\app\Controllers\Tasks.php(30): App\Controllers\Security_Controller->__construct()
+#10 C:\xampp\htdocs\crm\system\CodeIgniter.php(903): App\Controllers\Tasks->__construct()
+#11 C:\xampp\htdocs\crm\system\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+#12 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#14 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#15 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#16 {main}
+CRITICAL - 2025-12-08 11:00:32 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: tasks/all_tasks]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Models\Crud_model.php(28): CodeIgniter\Database\BaseConnection->query('SET sql_mode = \'\'')
+ 3 APPPATH\Models\Settings_model.php(11): App\Models\Crud_model->__construct('settings')
+ 4 SYSTEMPATH\Config\Factories.php(236): App\Models\Settings_model->__construct(null)
+ 5 SYSTEMPATH\Config\Factories.php(170): CodeIgniter\Config\Factories::createInstance('models', 'App\\Models\\Settings_model', [...])
+ 6 SYSTEMPATH\Common.php(804): CodeIgniter\Config\Factories::__callStatic('models', [...])
+ 7 APPPATH\Controllers\App_Controller.php(101): model('App\\Models\\Settings_model')
+ 8 APPPATH\Controllers\Security_Controller.php(21): App\Controllers\App_Controller->__construct()
+ 9 APPPATH\Controllers\Tasks.php(30): App\Controllers\Security_Controller->__construct()
+10 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Tasks->__construct()
+11 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-12-08 11:00:38 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'fasccrm1', 3306, '', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\crm\app\Models\Crud_model.php(28): CodeIgniter\Database\BaseConnection->query('SET sql_mode = ...')
+#4 C:\xampp\htdocs\crm\app\Models\Settings_model.php(11): App\Models\Crud_model->__construct('settings')
+#5 C:\xampp\htdocs\crm\system\Config\Factories.php(236): App\Models\Settings_model->__construct(NULL)
+#6 C:\xampp\htdocs\crm\system\Config\Factories.php(170): CodeIgniter\Config\Factories::createInstance('models', 'App\\Models\\Sett...', Array)
+#7 C:\xampp\htdocs\crm\system\Common.php(804): CodeIgniter\Config\Factories::__callStatic('models', Array)
+#8 C:\xampp\htdocs\crm\app\Controllers\App_Controller.php(101): model('App\\Models\\Sett...')
+#9 C:\xampp\htdocs\crm\app\Controllers\Pwa.php(7): App\Controllers\App_Controller->__construct()
+#10 C:\xampp\htdocs\crm\system\CodeIgniter.php(903): App\Controllers\Pwa->__construct()
+#11 C:\xampp\htdocs\crm\system\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+#12 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#14 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#15 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#16 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\crm\app\Models\Crud_model.php(28): CodeIgniter\Database\BaseConnection->query('SET sql_mode = ...')
+#3 C:\xampp\htdocs\crm\app\Models\Settings_model.php(11): App\Models\Crud_model->__construct('settings')
+#4 C:\xampp\htdocs\crm\system\Config\Factories.php(236): App\Models\Settings_model->__construct(NULL)
+#5 C:\xampp\htdocs\crm\system\Config\Factories.php(170): CodeIgniter\Config\Factories::createInstance('models', 'App\\Models\\Sett...', Array)
+#6 C:\xampp\htdocs\crm\system\Common.php(804): CodeIgniter\Config\Factories::__callStatic('models', Array)
+#7 C:\xampp\htdocs\crm\app\Controllers\App_Controller.php(101): model('App\\Models\\Sett...')
+#8 C:\xampp\htdocs\crm\app\Controllers\Pwa.php(7): App\Controllers\App_Controller->__construct()
+#9 C:\xampp\htdocs\crm\system\CodeIgniter.php(903): App\Controllers\Pwa->__construct()
+#10 C:\xampp\htdocs\crm\system\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+#11 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#13 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 {main}
+CRITICAL - 2025-12-08 11:00:38 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: pwa/service_worker]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Models\Crud_model.php(28): CodeIgniter\Database\BaseConnection->query('SET sql_mode = \'\'')
+ 3 APPPATH\Models\Settings_model.php(11): App\Models\Crud_model->__construct('settings')
+ 4 SYSTEMPATH\Config\Factories.php(236): App\Models\Settings_model->__construct(null)
+ 5 SYSTEMPATH\Config\Factories.php(170): CodeIgniter\Config\Factories::createInstance('models', 'App\\Models\\Settings_model', [...])
+ 6 SYSTEMPATH\Common.php(804): CodeIgniter\Config\Factories::__callStatic('models', [...])
+ 7 APPPATH\Controllers\App_Controller.php(101): model('App\\Models\\Settings_model')
+ 8 APPPATH\Controllers\Pwa.php(7): App\Controllers\App_Controller->__construct()
+ 9 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Pwa->__construct()
+10 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-12-08 11:02:50 --> ============================================
+ERROR - 2025-12-08 11:02:50 --> Chatbot process_message CALLED
+ERROR - 2025-12-08 11:02:50 --> POST data: Array
+(
+    [fasc_csrf_token] => b4efa53a3c3d0a7add1fd3aede46f494
+    [message] => hi
+)
+
+ERROR - 2025-12-08 11:02:50 --> Request method: POST
+ERROR - 2025-12-08 11:02:50 --> ============================================
+ERROR - 2025-12-08 11:02:51 --> mysqli_sql_exception: Unknown column 'r.name' in 'field list' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT r.name, ...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT r.name, ...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT r.name, ...')
+#3 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(256): CodeIgniter\Database\BaseConnection->query('SELECT r.name, ...')
+#4 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(75): CometAgent->execute_sql('SELECT r.name, ...')
+#5 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(343): CometAgent->process_message('hi')
+#6 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-08 11:03:19 --> ============================================
+ERROR - 2025-12-08 11:03:19 --> Chatbot process_message CALLED
+ERROR - 2025-12-08 11:03:19 --> POST data: Array
+(
+    [fasc_csrf_token] => b4efa53a3c3d0a7add1fd3aede46f494
+    [message] => How many clients have multiple open project tickets?
+)
+
+ERROR - 2025-12-08 11:03:19 --> Request method: POST
+ERROR - 2025-12-08 11:03:19 --> ============================================
+ERROR - 2025-12-08 11:03:42 --> ============================================
+ERROR - 2025-12-08 11:03:42 --> Chatbot process_message CALLED
+ERROR - 2025-12-08 11:03:42 --> POST data: Array
+(
+    [fasc_csrf_token] => b4efa53a3c3d0a7add1fd3aede46f494
+    [message] => What is the price of the Zalonspa Website project?
+)
+
+ERROR - 2025-12-08 11:03:42 --> Request method: POST
+ERROR - 2025-12-08 11:03:42 --> ============================================
+ERROR - 2025-12-08 11:03:42 --> mysqli_sql_exception: Unknown column 'name' in 'field list' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT name, bu...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT name, bu...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT name, bu...')
+#3 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(256): CodeIgniter\Database\BaseConnection->query('SELECT name, bu...')
+#4 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(124): CometAgent->execute_sql('SELECT name, bu...')
+#5 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(43): CometAgent->semantic_router('What is the pri...')
+#6 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(343): CometAgent->process_message('What is the pri...')
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#9 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+ERROR - 2025-12-08 11:03:42 --> mysqli_sql_exception: Unknown column 'name' in 'field list' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT name, bu...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT name, bu...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT name, bu...')
+#3 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(256): CodeIgniter\Database\BaseConnection->query('SELECT name, bu...')
+#4 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(124): CometAgent->execute_sql('SELECT name, bu...')
+#5 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(43): CometAgent->semantic_router('What is the pri...')
+#6 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(343): CometAgent->process_message('What is the pri...')
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#9 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+ERROR - 2025-12-08 11:03:44 --> mysqli_sql_exception: Unknown column 'amount' in 'field list' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT SUM(amou...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(amou...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(amou...')
+#3 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(256): CodeIgniter\Database\BaseConnection->query('SELECT SUM(amou...')
+#4 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(75): CometAgent->execute_sql('SELECT SUM(amou...')
+#5 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(343): CometAgent->process_message('What is the pri...')
+#6 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-08 11:09:25 --> ============================================
+ERROR - 2025-12-08 11:09:25 --> Chatbot process_message CALLED
+ERROR - 2025-12-08 11:09:25 --> POST data: Array
+(
+    [fasc_csrf_token] => b4efa53a3c3d0a7add1fd3aede46f494
+    [message] => what is the price of Jalan Spa website project
+)
+
+ERROR - 2025-12-08 11:09:25 --> Request method: POST
+ERROR - 2025-12-08 11:09:25 --> ============================================
+ERROR - 2025-12-08 11:09:25 --> mysqli_sql_exception: Unknown column 'name' in 'field list' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT name, bu...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT name, bu...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT name, bu...')
+#3 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(256): CodeIgniter\Database\BaseConnection->query('SELECT name, bu...')
+#4 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(124): CometAgent->execute_sql('SELECT name, bu...')
+#5 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(43): CometAgent->semantic_router('what is the pri...')
+#6 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(343): CometAgent->process_message('what is the pri...')
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#9 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+ERROR - 2025-12-08 11:09:25 --> mysqli_sql_exception: Unknown column 'name' in 'field list' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT name, bu...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT name, bu...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT name, bu...')
+#3 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(256): CodeIgniter\Database\BaseConnection->query('SELECT name, bu...')
+#4 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(124): CometAgent->execute_sql('SELECT name, bu...')
+#5 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(43): CometAgent->semantic_router('what is the pri...')
+#6 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(343): CometAgent->process_message('what is the pri...')
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#9 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+ERROR - 2025-12-08 11:09:26 --> mysqli_sql_exception: Unknown column 'amount' in 'field list' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT SUM(amou...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(amou...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(amou...')
+#3 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(256): CodeIgniter\Database\BaseConnection->query('SELECT SUM(amou...')
+#4 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(75): CometAgent->execute_sql('SELECT SUM(amou...')
+#5 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(343): CometAgent->process_message('what is the pri...')
+#6 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-08 11:09:45 --> ============================================
+ERROR - 2025-12-08 11:09:45 --> Chatbot process_message CALLED
+ERROR - 2025-12-08 11:09:45 --> POST data: Array
+(
+    [fasc_csrf_token] => b4efa53a3c3d0a7add1fd3aede46f494
+    [message] => what is the price of Salon Spa website
+)
+
+ERROR - 2025-12-08 11:09:45 --> Request method: POST
+ERROR - 2025-12-08 11:09:45 --> ============================================
+ERROR - 2025-12-08 11:09:45 --> mysqli_sql_exception: Unknown column 'name' in 'field list' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT name, bu...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT name, bu...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT name, bu...')
+#3 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(256): CodeIgniter\Database\BaseConnection->query('SELECT name, bu...')
+#4 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(124): CometAgent->execute_sql('SELECT name, bu...')
+#5 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(43): CometAgent->semantic_router('what is the pri...')
+#6 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(343): CometAgent->process_message('what is the pri...')
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#9 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+ERROR - 2025-12-08 11:09:45 --> mysqli_sql_exception: Unknown column 'name' in 'field list' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT name, bu...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT name, bu...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT name, bu...')
+#3 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(256): CodeIgniter\Database\BaseConnection->query('SELECT name, bu...')
+#4 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(124): CometAgent->execute_sql('SELECT name, bu...')
+#5 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(43): CometAgent->semantic_router('what is the pri...')
+#6 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(343): CometAgent->process_message('what is the pri...')
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#9 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+ERROR - 2025-12-08 11:09:46 --> mysqli_sql_exception: Unknown column 'i.amount' in 'field list' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT i.amount...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT i.amount...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT i.amount...')
+#3 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(256): CodeIgniter\Database\BaseConnection->query('SELECT i.amount...')
+#4 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(75): CometAgent->execute_sql('SELECT i.amount...')
+#5 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(343): CometAgent->process_message('what is the pri...')
+#6 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-08 11:09:52 --> ============================================
+ERROR - 2025-12-08 11:09:52 --> Chatbot process_message CALLED
+ERROR - 2025-12-08 11:09:52 --> POST data: Array
+(
+    [fasc_csrf_token] => b4efa53a3c3d0a7add1fd3aede46f494
+    [message] => what is the price of easy Badhai
+)
+
+ERROR - 2025-12-08 11:09:52 --> Request method: POST
+ERROR - 2025-12-08 11:09:52 --> ============================================
+ERROR - 2025-12-08 11:09:52 --> mysqli_sql_exception: Unknown column 'name' in 'field list' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT name, bu...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT name, bu...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT name, bu...')
+#3 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(256): CodeIgniter\Database\BaseConnection->query('SELECT name, bu...')
+#4 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(124): CometAgent->execute_sql('SELECT name, bu...')
+#5 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(43): CometAgent->semantic_router('what is the pri...')
+#6 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(343): CometAgent->process_message('what is the pri...')
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#9 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+ERROR - 2025-12-08 11:09:52 --> mysqli_sql_exception: Unknown column 'name' in 'field list' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT name, bu...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT name, bu...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT name, bu...')
+#3 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(256): CodeIgniter\Database\BaseConnection->query('SELECT name, bu...')
+#4 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(124): CometAgent->execute_sql('SELECT name, bu...')
+#5 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(43): CometAgent->semantic_router('what is the pri...')
+#6 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(343): CometAgent->process_message('what is the pri...')
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#9 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+ERROR - 2025-12-08 11:09:54 --> mysqli_sql_exception: Unknown column 'r.name' in 'field list' in C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\crm\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT r.name A...', 0)
+#1 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT r.name A...')
+#2 C:\xampp\htdocs\crm\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT r.name A...')
+#3 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(256): CodeIgniter\Database\BaseConnection->query('SELECT r.name A...')
+#4 C:\xampp\htdocs\crm\plugins\crm-chatbot\libraries\CometAgent.php(75): CometAgent->execute_sql('SELECT r.name A...')
+#5 C:\xampp\htdocs\crm\app\Controllers\Chatbot.php(343): CometAgent->process_message('what is the pri...')
+#6 C:\xampp\htdocs\crm\system\CodeIgniter.php(933): App\Controllers\Chatbot->process_message()
+#7 C:\xampp\htdocs\crm\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Chatbot))
+#8 C:\xampp\htdocs\crm\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\crm\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\crm\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\crm\index.php(75): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}

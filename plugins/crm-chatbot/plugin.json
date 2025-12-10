@@ -1,0 +1,9 @@
+{
+    "name": "CRM Voice Assistant",
+    "version": "1.0.0",
+    "description": "Voice-powered CRM assistant using AI for natural language queries and commands",
+    "author": "Fasc AI",
+    "author_url": "https://crm.fascai.com",
+    "plugin_url": "https://crm.fascai.com",
+    "requires_at_least": "3.9.4"
+}

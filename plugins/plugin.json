@@ -1,0 +1,20 @@
+{
+  "name": "Voice Agent Pro",
+  "version": "1.0.2",
+  "description": "Voice-powered CRM assistant using AI for natural language queries and commands",
+  "author": "Abhishek Kumar Jha",
+  "compatible_version": "3.9.4",
+  "requires": {
+    "php": ">=7.4",
+    "curl": true
+  },
+  "hooks": [
+    "before_dashboard_render",
+    "admin_menu"
+  ],
+  "assets": [
+    "assets/js/voiceagent.js",
+    "assets/css/style.css"
+  ]
+}
+
